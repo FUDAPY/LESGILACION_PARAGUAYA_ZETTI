@@ -1,5 +1,17 @@
 # Changelog
 
+## Sin publicar — mejoras para IA (inspiradas en RAGFlow)
+
+### Añadido
+
+- `scripts/generar_chunks.py`: troceado por artículo/sección con jerarquía y
+  metadatos (`docs/corpus-chunks.jsonl`: 14 428 chunks de 215 documentos;
+  `docs/chunks-estadisticas.md`).
+- `docs/corpus-chunks.md`: esquema, reglas de troceado y ejemplo real.
+- `validar.py` valida cobertura/ids/texto de los chunks; CI ejecuta
+  `generar_chunks.py --check`.
+
+
 ## v1.0.0 — 2026-12-26
 
 Primera versión estructurada con metadatos normalizados, índices, búsqueda y

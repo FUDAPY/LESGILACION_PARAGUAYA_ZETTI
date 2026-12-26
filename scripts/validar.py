@@ -135,6 +135,39 @@ def main():
         if len(rels) > 1:
             warnings.append(f'{fuero} / {num!r}: {len(rels)} documentos ({", ".join(rels)})')
 
+    # Corpus troceado (chunks)
+    chunks_path = os.path.join(DOCS, 'corpus-chunks.jsonl')
+    chunks_count = 0
+    if not os.path.exists(chunks_path):
+        errors.append('Falta docs/corpus-chunks.jsonl (ejecutar scripts/generar_chunks.py)')
+    else:
+        try:
+            ids = set()
+            por_ruta = {}
+            for linea in open(chunks_path, encoding='utf-8'):
+                linea = linea.strip()
+                if not linea:
+                    continue
+                c = json.loads(linea)
+                chunks_count += 1
+                cid = c.get('chunk_id')
+                if not cid or cid in ids:
+                    errors.append(f'Chunk con chunk_id vacío o duplicado: {cid!r}')
+                ids.add(cid)
+                ruta = c.get('ruta')
+                if ruta not in files_set:
+                    errors.append(f'Chunk {cid}: ruta inexistente {ruta!r}')
+                if not str(c.get('texto', '')).strip():
+                    errors.append(f'Chunk {cid}: texto vacío')
+                if c.get('fuero') != (ruta or '').split('/')[0]:
+                    errors.append(f'Chunk {cid}: fuero no coincide con la ruta')
+                por_ruta[ruta] = por_ruta.get(ruta, 0) + 1
+            sin_chunks = files_set - set(por_ruta)
+            if sin_chunks:
+                errors.append(f'Documentos sin chunks ({len(sin_chunks)}): {sorted(sin_chunks)[:5]}')
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f'corpus-chunks.jsonl inválido: {exc}')
+
     # Índice de búsqueda
     idx_path = os.path.join(DOCS, 'indice-busqueda.json')
     if not os.path.exists(idx_path):
@@ -155,6 +188,7 @@ def main():
             errors.append(f'Índice JSON inválido: {exc}')
 
     print(f'Documentos validados: {count}')
+    print(f'Chunks validados: {chunks_count}')
     print(f'Advertencias: {len(warnings)}')
     for w in warnings:
         print('  [aviso]', w)

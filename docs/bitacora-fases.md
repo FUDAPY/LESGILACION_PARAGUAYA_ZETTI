@@ -141,12 +141,37 @@ Civil más su guía, que comparten `Ley N° 1183/1985`).
   mismo commit**, con los mismos metadatos normalizados, índices, búsqueda,
   validación y CI. No se perdió contenido.
 
+## Fase 7 — Troceado jurídico por artículo/sección (inspirado en RAGFlow)
+
+- Referencia estudiada: repositorio `infiniflow/ragflow` (documentación de
+  *Title Chunker* —modo Hierarchy—, *Laws*, metadatos, compilación de
+  conocimiento y *Retrieval Testing*).
+- `scripts/generar_chunks.py` trocea los 215 documentos en **14 428 chunks**
+  (13 215 de artículo, 962 de sección, 251 de preámbulo) y genera:
+  - `docs/corpus-chunks.jsonl` (un JSON por línea, autocontenido: texto
+    literal + metadatos + `jerarquia` + `tipo_chunk` + `articulo`).
+  - `docs/chunks-estadisticas.md`.
+  - `docs/corpus-chunks.md` (esquema, reglas y ejemplo real).
+- Reglas verificadas contra el corpus real: formatos de artículo en negrita,
+  texto plano, romanos y con paréntesis descriptivo; marcadores planos solo
+  si son >= 10 % del documento (evita partir la Ley 5895 al citar el
+  «Art. 1.050.»); jerarquía por encabezados Markdown y etiquetas
+  LIBRO/TÍTULO/CAPÍTULO/SECCIÓN; subtítulos bajo etiquetas desnudas;
+  fragmentos > 6000 caracteres divididos con solapamiento de 300; documentos
+  sin articulado (93) troceados por encabezados.
+- Resultado de cobertura: 0 documentos sin chunks, 0 `chunk_id` duplicados,
+  0 textos vacíos; 215/215 documentos. `validar.py` valida la cobertura y
+  coherencia de `corpus-chunks.jsonl`; el workflow añade
+  `generar_chunks.py --check`.
+- `README.md` actualizado (tabla de recursos y comandos).
+
 ## Comandos de verificación
 
 ```bash
 python3 scripts/normalizar_metadatos.py --check   # exit 0
 python3 scripts/generar_indice.py --check         # exit 0
-python3 scripts/validar.py                        # 0 errores
+python3 scripts/generar_chunks.py --check         # exit 0
+python3 scripts/validar.py                        # 0 errores, 14 428 chunks
 python3 scripts/buscar.py "violencia domestica" --fuero "JUSTICIA DE PAZ"
 python3 -m http.server 8000   # abrir http://localhost:8000/public/
 ```

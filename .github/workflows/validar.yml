@@ -40,5 +40,8 @@ jobs:
       - name: Verificar índices al día
         run: python scripts/generar_indice.py --check
 
-      - name: Validar frontmatter e índice
+      - name: Verificar corpus troceado al día
+        run: python scripts/generar_chunks.py --check
+
+      - name: Validar frontmatter, índice y chunks
         run: python scripts/validar.py

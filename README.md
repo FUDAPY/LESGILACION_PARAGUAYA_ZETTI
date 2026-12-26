@@ -159,6 +159,9 @@ El acervo se indexa y valida de forma automática a partir del frontmatter. **No
 | [`docs/libros-paraguayos.md`](docs/libros-paraguayos.md) | Catálogo de los 9 "libros" (fueros) del acervo, con descripción, conteo y textos fundamentales. |
 | [`docs/palabras-clave-universales.md`](docs/palabras-clave-universales.md) | Glosario de palabras clave extraídas de nombres de archivo y secciones "Palabras clave". |
 | [`docs/indice-busqueda.json`](docs/indice-busqueda.json) | Índice máquina-legible para IA: metadatos, encabezados, extracto y campo `busqueda` normalizado. |
+| [`docs/corpus-chunks.jsonl`](docs/corpus-chunks.jsonl) | Corpus troceado por artículo/sección (14 428 chunks) con jerarquía y metadatos; listo para RAG/IA. |
+| [`docs/corpus-chunks.md`](docs/corpus-chunks.md) | Esquema, reglas de troceado y ejemplos de uso de `corpus-chunks.jsonl`. |
+| [`docs/chunks-estadisticas.md`](docs/chunks-estadisticas.md) | Estadísticas de la troceada: chunks por tipo, fuero y documento. |
 | [`docs/busqueda-simple.md`](docs/busqueda-simple.md) | Guía de búsqueda para humanos y protocolo de citación para IA. |
 | [`docs/esquema-metadatos.md`](docs/esquema-metadatos.md) | Esquema del frontmatter, vocabularios controlados y reglas de derivación. |
 | [`public/search.html`](public/search.html) | Buscador estático en el navegador (texto, fuero, tipo, estado y subcategoría). |
@@ -170,6 +173,8 @@ El acervo se indexa y valida de forma automática a partir del frontmatter. **No
 python3 scripts/validar.py                  # valida frontmatter, vocabularios, coherencia e índice
 python3 scripts/generar_indice.py           # regenera docs/indice-*.md, libros-paraguayos.md y el JSON
 python3 scripts/generar_indice.py --check   # falla si los índices están desactualizados
+python3 scripts/generar_chunks.py           # regenera docs/corpus-chunks.jsonl y sus estadísticas
+python3 scripts/generar_chunks.py --check   # falla si los chunks están desactualizados
 python3 scripts/normalizar_metadatos.py --check  # verifica metadatos ya normalizados
 python3 scripts/buscar.py "consumidor" --fuero "CIVIL Y COMERCIAL"
 ```
