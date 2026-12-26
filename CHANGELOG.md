@@ -36,3 +36,6 @@ validación automática.
   `vigencia`.
 - No se añadieron campos que el acervo no tenía (`area`, `fecha_promulgacion`,
   `numero_gaceta`); `fuero` cumple el rol de área.
+- Las 8 ramas `feat/acervo-*` se convergieron con `main` (fast-forward; mismo
+  commit en todas), conservando el contenido de las 5 fichas del commit local
+  `a7ad3b2` que ya estaban integradas en `main`.

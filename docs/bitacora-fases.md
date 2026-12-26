@@ -118,7 +118,28 @@ Civil más su guía, que comparten `Ley N° 1183/1985`).
   buscador se sirven correctamente (verificado con HTTP 200 y búsqueda real).
 - **Pendiente (opcional):** replicar la normalización en las 8 ramas
   `feat/acervo-*` si se desea converger todas; esta iteración trabajó solo
-  sobre `main`.
+  sobre `main`. → **Resuelto en la Fase 6.**
+
+## Fase 6 — Convergencia de las ramas `feat/acervo-*`
+
+- Las 8 ramas `feat/acervo-*` eran ancestros de `main` (es decir, ya estaban
+  completamente contenidas en `main`), salvo
+  `feat/acervo-contencioso-administrativo`, que tenía un commit local sin
+  publicar (`a7ad3b2`, «incorporar 5 fichas de jurisprudencia CSJ del fuero
+  Contencioso Administrativo»). Ese commit añadía 5 fichas bajo la carpeta
+  `CONTENCIOSIOSO ADMINISTRATIVO` (sin la segunda «O»). Se verificó que las 5
+  fichas **ya están en `main`** en `CONTENCIOSO ADMINISTRATIVO/Jurisprudencia
+  CSJ/` con el cuerpo idéntico (comparado por md5 tras el frontmatter) y los
+  metadatos normalizados; el commit quedó respaldado localmente con el tag
+  `respaldo-contencioso-a7ad3b2`.
+- Se reparó el worktree de `feat/acervo-penal` (su archivo `.git` apuntaba a la
+  ruta antigua del repo, anterior a moverlo a `Escritorio/varios/`) mediante
+  `git worktree repair`; estaba limpio.
+- Todas las ramas `feat/acervo-*` locales se fast-forwardearon a `main` y se
+  publicaron en `origin` (sin `--force`: todos los pushes fueron
+  fast-forward). Resultado: **`main` y las 8 ramas `feat/acervo-*` apuntan al
+  mismo commit**, con los mismos metadatos normalizados, índices, búsqueda,
+  validación y CI. No se perdió contenido.
 
 ## Comandos de verificación
 
