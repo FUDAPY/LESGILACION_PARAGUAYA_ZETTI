@@ -176,7 +176,7 @@ python3 scripts/buscar.py "consumidor" --fuero "CIVIL Y COMERCIAL"
 
 La única dependencia es `pyyaml` (ver `requirements-dev.txt`). El flujo de GitHub Actions [`.github/workflows/validar.yml`](.github/workflows/validar.yml) ejecuta estas comprobaciones en cada push y pull request hacia `main`.
 
-Para habilitar el buscador en GitHub Pages: *Settings → Pages → Deploy from a branch* → rama `main`, carpeta `/ (root)`; quedará en `https://FUDAPY.github.io/LESGILACION_PARAGUAYA_ZETTI/public/search.html`.
+El buscador está publicado en GitHub Pages: **<https://fudapy.github.io/LESGILACION_PARAGUAYA_ZETTI/public/search.html>** (Pages sirve la rama `main`, carpeta raíz; el archivo `.nojekyll` hace que los `.md` y las carpetas con espacios se sirvan tal cual).
 
 ---
 

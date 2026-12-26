@@ -20,6 +20,8 @@ validación automática.
 - Documentación: `docs/esquema-metadatos.md`, `docs/busqueda-simple.md`,
   `docs/bitacora-fases.md`.
 - CI: `.github/workflows/validar.yml`; `requirements-dev.txt`; `.gitattributes`.
+- `.nojekyll` para que GitHub Pages sirva los `.md` y las carpetas con espacios.
+- Buscador publicado en <https://fudapy.github.io/LESGILACION_PARAGUAYA_ZETTI/public/search.html>.
 - `README.md`: esquema con `estado_vigencia` y sección «Índices, Búsqueda y
   Validación».
 

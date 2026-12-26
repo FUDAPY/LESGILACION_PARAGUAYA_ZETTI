@@ -102,17 +102,23 @@ Civil más su guía, que comparten `Ley N° 1183/1985`).
 
 - `.github/workflows/validar.yml`: en push/PR a `main` instala PyYAML y ejecuta
   `normalizar_metadatos.py --check`, `generar_indice.py --check` y
-  `validar.py`.
+  `validar.py`. El primer run falló porque `CHANGELOG.md` (raíz) se colaba como
+  documento del acervo; se limitó la recolección y validación a los `.md`
+  ubicados dentro de los 9 fueros. Runs posteriores: **success**.
 - `requirements-dev.txt` (`pyyaml>=6.0`), `.gitattributes` (LF) y
   `.gitignore` (se añade `__pycache__/`).
 - README actualizado: esquema con `estado_vigencia` y sección 5 «Índices,
   Búsqueda y Validación».
 - Tag `v1.0.0` («Primera versión estructurada con metadatos normalizados,
-  índices, búsqueda y validación»).
-- **Pendiente de acción manual en GitHub (requiere permisos de admin del
-  repositorio):** habilitar Pages (*Settings → Pages → main / root*) para el
-  buscador y activar las ramas `feat/acervo-*` si se desea replicar la
-  normalización en ellas (esta iteración trabajó solo sobre `main`).
+  índices, búsqueda y validación») publicado en `origin`.
+- GitHub Pages habilitado (fuente: rama `main`, raíz) y publicado:
+  <https://fudapy.github.io/LESGILACION_PARAGUAYA_ZETTI/public/search.html>.
+  Se añadió `.nojekyll` porque el build Jekyll devolvía 404 para las carpetas
+  con espacios (`CIVIL Y COMERCIAL/…`); con `.nojekyll` los `.md` y el
+  buscador se sirven correctamente (verificado con HTTP 200 y búsqueda real).
+- **Pendiente (opcional):** replicar la normalización en las 8 ramas
+  `feat/acervo-*` si se desea converger todas; esta iteración trabajó solo
+  sobre `main`.
 
 ## Comandos de verificación
 
