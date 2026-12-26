@@ -162,6 +162,10 @@ def recolectar():
                 continue
             p = os.path.join(root, f)
             rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
+            # Solo se indexan documentos dentro de los 9 fueros del acervo
+            # (README.md, CHANGELOG.md y otros archivos raíz quedan excluidos).
+            if rel.split('/')[0] not in FUEROS_ORDEN:
+                continue
             fm, body, encabezados, extracto = parse_doc(p)
             parts = rel.split('/')
             fuero = parts[0]

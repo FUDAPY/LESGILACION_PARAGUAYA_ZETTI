@@ -65,6 +65,9 @@ def main():
                 continue
             p = os.path.join(root, f)
             rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
+            # Solo forman parte del acervo los .md dentro de un fuero.
+            if rel.split('/')[0] not in FUEROS:
+                continue
             files_set.add(rel)
             count += 1
             text = open(p, encoding='utf-8').read()

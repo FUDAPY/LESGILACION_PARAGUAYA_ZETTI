@@ -21,7 +21,12 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = {'.git', 'docs', 'scripts', '.github', 'node_modules'}
+SKIP_DIRS = {'.git', 'docs', 'scripts', '.github', 'node_modules', 'public'}
+FUEROS = {
+    'CIVIL Y COMERCIAL', 'CONTENCIOSO ADMINISTRATIVO', 'JUSTICIA DE PAZ',
+    'LABORAL', 'LEYES ESPECIALES Y TRANSVERSALES', 'NIÑEZ Y ADOLESCENCIA',
+    'PENAL', 'SALA CONSTITUCIONAL', 'TRIBUNAL DE CUENTAS',
+}
 
 # Mapping de valores no canónicos -> vocabulario controlado (README §3)
 TIPO_MAP = {
@@ -200,6 +205,9 @@ def main():
                 continue
             p = os.path.join(root, f)
             rel = os.path.relpath(p, ROOT)
+            # Solo los documentos dentro de un fuero (no README/CHANGELOG raíz).
+            if rel.replace(os.sep, '/').split('/')[0] not in FUEROS:
+                continue
             total += 1
             changes, did = process(p, check=check)
             if did:
