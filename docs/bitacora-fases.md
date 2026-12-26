@@ -165,13 +165,40 @@ Civil más su guía, que comparten `Ley N° 1183/1985`).
   `generar_chunks.py --check`.
 - `README.md` actualizado (tabla de recursos y comandos).
 
+## Fase 8 — Grafo de referencias normativas (inspirado en el Knowledge Graph de RAGFlow)
+
+- `scripts/generar_grafo.py` extrae **solo citas literales** del cuerpo de los
+  documentos: `Ley N° X/AAAA`, `Acordada Nº`, `Resolución ... Nº`,
+  `Decreto N°`, `Decreto-Ley N°`, `Acuerdo y Sentencia`/`AyS`,
+  `Auto Interlocutorio Nº` y la mención literal «Constitución Nacional».
+  No infiere relaciones implícitas, temas ni vínculos por artículo aislado.
+- Catálogo de normas construido desde `numero_norma` del frontmatter (156
+  claves; una norma puede estar en varios documentos, p. ej. los 6 tomos del
+  Código Civil). Cada cita se resuelve contra ese catálogo; si no hay
+  documento en el acervo queda como `resuelta: false` (no se inventan
+  destinos). Los años de dos dígitos se resuelven contra el catálogo o con
+  pivote 30; las citas sin año solo si el número es único en el catálogo.
+- Se excluyen las auto-referencias (un documento que menciona la norma que él
+  mismo contiene) y falsos positivos como «cumplir la Ley 1. Cada Estado» o
+  «ley 1» en minúscula sin número de norma.
+- Resultado: **215 documentos; 391 normas citadas (93 presentes en el acervo,
+  298 externas/no resueltas); 1 171 menciones**; cada arista guarda hasta 2
+  contextos literales para auditoría. 46 documentos no tienen citas salientes.
+- Salidas: `docs/grafo-referencias.json` (1,4 MB; `meta`, `normas` y
+  `documentos`, aristas simétricas documento↔norma) y
+  `docs/grafo-referencias.md` (resumen legible).
+- `validar.py` comprueba cobertura, simetría de aristas, destinos existentes,
+  contextos no vacíos y totales; el workflow añade `generar_grafo.py --check`.
+- `README.md`, este documento y `CHANGELOG.md` actualizados.
+
 ## Comandos de verificación
 
 ```bash
 python3 scripts/normalizar_metadatos.py --check   # exit 0
 python3 scripts/generar_indice.py --check         # exit 0
 python3 scripts/generar_chunks.py --check         # exit 0
-python3 scripts/validar.py                        # 0 errores, 14 428 chunks
+python3 scripts/generar_grafo.py --check          # exit 0
+python3 scripts/validar.py                        # 0 errores, 14 428 chunks, 391 normas
 python3 scripts/buscar.py "violencia domestica" --fuero "JUSTICIA DE PAZ"
 python3 -m http.server 8000   # abrir http://localhost:8000/public/
 ```

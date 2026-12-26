@@ -162,6 +162,8 @@ El acervo se indexa y valida de forma automática a partir del frontmatter. **No
 | [`docs/corpus-chunks.jsonl`](docs/corpus-chunks.jsonl) | Corpus troceado por artículo/sección (14 428 chunks) con jerarquía y metadatos; listo para RAG/IA. |
 | [`docs/corpus-chunks.md`](docs/corpus-chunks.md) | Esquema, reglas de troceado y ejemplos de uso de `corpus-chunks.jsonl`. |
 | [`docs/chunks-estadisticas.md`](docs/chunks-estadisticas.md) | Estadísticas de la troceada: chunks por tipo, fuero y documento. |
+| [`docs/grafo-referencias.json`](docs/grafo-referencias.json) | Grafo de referencias normativas: 391 normas citadas y 1 171 citas documento→norma con contextos literales y destinos resueltos contra el acervo. |
+| [`docs/grafo-referencias.md`](docs/grafo-referencias.md) | Resumen legible del grafo: normas más citadas, citas no resueltas y documentos con más referencias. |
 | [`docs/busqueda-simple.md`](docs/busqueda-simple.md) | Guía de búsqueda para humanos y protocolo de citación para IA. |
 | [`docs/esquema-metadatos.md`](docs/esquema-metadatos.md) | Esquema del frontmatter, vocabularios controlados y reglas de derivación. |
 | [`public/search.html`](public/search.html) | Buscador estático en el navegador (texto, fuero, tipo, estado y subcategoría). |
@@ -175,6 +177,8 @@ python3 scripts/generar_indice.py           # regenera docs/indice-*.md, libros-
 python3 scripts/generar_indice.py --check   # falla si los índices están desactualizados
 python3 scripts/generar_chunks.py           # regenera docs/corpus-chunks.jsonl y sus estadísticas
 python3 scripts/generar_chunks.py --check   # falla si los chunks están desactualizados
+python3 scripts/generar_grafo.py            # regenera docs/grafo-referencias.json y .md
+python3 scripts/generar_grafo.py --check    # falla si el grafo está desactualizado
 python3 scripts/normalizar_metadatos.py --check  # verifica metadatos ya normalizados
 python3 scripts/buscar.py "consumidor" --fuero "CIVIL Y COMERCIAL"
 ```

@@ -10,6 +10,11 @@
 - `docs/corpus-chunks.md`: esquema, reglas de troceado y ejemplo real.
 - `validar.py` valida cobertura/ids/texto de los chunks; CI ejecuta
   `generar_chunks.py --check`.
+- `scripts/generar_grafo.py`: grafo de referencias normativas extraído de
+  citas literales (`docs/grafo-referencias.json`: 391 normas, 1 171 menciones,
+  93 normas resueltas contra el acervo; `docs/grafo-referencias.md`).
+- `validar.py` valida también el grafo (cobertura, simetría de aristas,
+  contextos); CI ejecuta `generar_grafo.py --check`.
 
 
 ## v1.0.0 — 2026-12-26

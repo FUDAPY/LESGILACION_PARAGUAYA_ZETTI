@@ -13,6 +13,10 @@ Controles:
   - `url_fuente` comienza con http (sin comillas escapadas)
   - `titulo` único (no duplicado)
   - el índice docs/indice-busqueda.json existe y cubre todos los archivos
+  - docs/corpus-chunks.jsonl existe, cubre los 215 documentos, sin ids
+    duplicados ni textos vacíos
+  - docs/grafo-referencias.json cubre los 215 documentos, sus aristas
+    documento→norma son simétricas y cada una tiene al menos un contexto literal
 
 Salida: exit 0 si no hay errores; exit 1 si hay errores.
 
@@ -168,6 +172,92 @@ def main():
         except Exception as exc:  # noqa: BLE001
             errors.append(f'corpus-chunks.jsonl inválido: {exc}')
 
+    # Grafo de referencias normativas
+    grafo_path = os.path.join(DOCS, 'grafo-referencias.json')
+    grafo_normas = 0
+    if not os.path.exists(grafo_path):
+        errors.append('Falta docs/grafo-referencias.json (ejecutar scripts/generar_grafo.py)')
+    else:
+        try:
+            g = json.load(open(grafo_path, encoding='utf-8'))
+            meta_g = g.get('meta', {})
+            normas = g.get('normas', {})
+            docs_g = g.get('documentos', {})
+            grafo_normas = len(normas)
+            if meta_g.get('total_documentos') != count:
+                errors.append(f'Grafo desactualizado: total_documentos={meta_g.get("total_documentos")} vs archivos={count}')
+            faltan = files_set - set(docs_g)
+            sobran = set(docs_g) - files_set
+            if faltan:
+                errors.append(f'Grafo sin {len(faltan)} documento(s): {sorted(faltan)[:5]}')
+            if sobran:
+                errors.append(f'Grafo con {len(sobran)} ruta(s) inexistente(s): {sorted(sobran)[:5]}')
+            if meta_g.get('total_normas_citadas') != len(normas):
+                errors.append('Grafo: total_normas_citadas no coincide con normas')
+            resueltas = sum(1 for n in normas.values() if n.get('resuelta'))
+            if meta_g.get('total_normas_resueltas') != resueltas:
+                errors.append('Grafo: total_normas_resueltas no coincide')
+            if meta_g.get('total_normas_no_resueltas') != len(normas) - resueltas:
+                errors.append('Grafo: total_normas_no_resueltas no coincide')
+            menciones = sum(n.get('menciones', 0) for n in normas.values())
+            if meta_g.get('total_menciones') != menciones:
+                errors.append('Grafo: total_menciones no coincide con la suma de normas')
+            aristas_normas = {}
+            for clave, n in normas.items():
+                if n.get('clave') != clave:
+                    errors.append(f'Grafo: clave de norma {clave!r} no coincide con su campo clave')
+                if not n.get('etiqueta'):
+                    errors.append(f'Grafo: norma {clave!r} sin etiqueta')
+                if n.get('resuelta') and not n.get('documentos'):
+                    errors.append(f'Grafo: norma resuelta {clave!r} sin documentos destino')
+                if not n.get('resuelta') and n.get('documentos'):
+                    errors.append(f'Grafo: norma no resuelta {clave!r} con documentos destino')
+                for ruta in n.get('documentos', []):
+                    if ruta not in files_set:
+                        errors.append(f'Grafo: norma {clave!r} apunta a ruta inexistente {ruta!r}')
+                cits = n.get('citada_por', [])
+                if n.get('menciones') != sum(c.get('menciones', 0) for c in cits):
+                    errors.append(f'Grafo: menciones inconsistentes en norma {clave!r}')
+                for c in cits:
+                    ruta_c = c.get('ruta')
+                    if ruta_c not in files_set:
+                        errors.append(f'Grafo: norma {clave!r} citada por ruta inexistente {ruta_c!r}')
+                    if not c.get('contextos'):
+                        errors.append(f'Grafo: arista {ruta_c} → {clave!r} sin contexto literal')
+                    aristas_normas[(ruta_c, clave)] = c.get('menciones')
+            aristas_docs = {}
+            for ruta, d in docs_g.items():
+                if ruta not in files_set:
+                    continue
+                refs = d.get('referencias', [])
+                if d.get('normas_citadas') != len(refs):
+                    errors.append(f'Grafo: normas_citadas incorrecto en {ruta}')
+                if d.get('menciones') != sum(r.get('menciones', 0) for r in refs):
+                    errors.append(f'Grafo: menciones incorrectas en {ruta}')
+                for r in refs:
+                    clave = r.get('clave')
+                    if clave not in normas:
+                        errors.append(f'Grafo: {ruta} cita norma inexistente {clave!r}')
+                    if not r.get('contextos'):
+                        errors.append(f'Grafo: arista {ruta} → {clave!r} sin contexto literal')
+                    dest = r.get('documentos_destino', [])
+                    for dst in dest:
+                        if dst not in files_set:
+                            errors.append(f'Grafo: {ruta} → {clave!r} destino inexistente {dst!r}')
+                    if r.get('resuelta') != bool(dest):
+                        errors.append(f'Grafo: resuelta incoherente en {ruta} → {clave!r}')
+                    aristas_docs[(ruta, clave)] = r.get('menciones')
+                union = sorted({dst for r in refs for dst in r.get('documentos_destino', [])})
+                if d.get('documentos_destino') != union:
+                    errors.append(f'Grafo: documentos_destino incoherentes en {ruta}')
+            if aristas_normas != aristas_docs:
+                errors.append(
+                    f'Grafo: aristas documento→norma no simétricas '
+                    f'({len(aristas_normas)} en normas vs {len(aristas_docs)} en documentos)'
+                )
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f'grafo-referencias.json inválido: {exc}')
+
     # Índice de búsqueda
     idx_path = os.path.join(DOCS, 'indice-busqueda.json')
     if not os.path.exists(idx_path):
@@ -189,6 +279,7 @@ def main():
 
     print(f'Documentos validados: {count}')
     print(f'Chunks validados: {chunks_count}')
+    print(f'Normas en el grafo: {grafo_normas}')
     print(f'Advertencias: {len(warnings)}')
     for w in warnings:
         print('  [aviso]', w)

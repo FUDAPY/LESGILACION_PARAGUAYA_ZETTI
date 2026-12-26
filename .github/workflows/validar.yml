@@ -43,5 +43,8 @@ jobs:
       - name: Verificar corpus troceado al día
         run: python scripts/generar_chunks.py --check
 
-      - name: Validar frontmatter, índice y chunks
+      - name: Verificar grafo de referencias al día
+        run: python scripts/generar_grafo.py --check
+
+      - name: Validar frontmatter, índice, chunks y grafo
         run: python scripts/validar.py
