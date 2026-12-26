@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1663/2001"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/623/ley-n-1663-aprueba-el-estatuto-de-roma-de-la-corte-penal-internacional-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

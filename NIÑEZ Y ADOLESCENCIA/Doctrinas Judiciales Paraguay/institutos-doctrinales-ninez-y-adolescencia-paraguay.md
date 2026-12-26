@@ -6,6 +6,7 @@ numero_norma: "Doctrina de la Protección Integral (Ley 1680/2001, Ley 6486/2020
 fuente: "Corte Suprema de Justicia del Paraguay / Tratadistas Nacionales de Derecho de la Niñez"
 url_fuente: "https://www.csj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

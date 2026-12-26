@@ -6,6 +6,7 @@ numero_norma: "Ley N° 6822/2021"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/10318/ley-n-6822-servicios-de-confianza-documento-electronico"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

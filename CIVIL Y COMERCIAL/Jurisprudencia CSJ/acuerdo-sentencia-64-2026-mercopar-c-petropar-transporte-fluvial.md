@@ -1,11 +1,12 @@
 ---
 titulo: "Acuerdo y Sentencia N° 64/2026 — Sala Civil (transporte fluvial, interpretación y modificación del contrato)"
-tipo: "Ficha de jurisprudencia"
+tipo: "JURISPRUDENCIA"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Acuerdo y Sentencia N° 64/2026"
 fuente: "Base de Jurisprudencia del Poder Judicial: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=124438 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=124438"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=124438\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=124438"
 vigencia: "Resolución judicial de caso concreto. No constituye precedente vinculante."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

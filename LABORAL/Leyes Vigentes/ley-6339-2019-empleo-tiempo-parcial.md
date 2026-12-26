@@ -6,6 +6,7 @@ numero_norma: "Ley N° 6339/2019"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/8905/ley-n-6339-que-regula-el-empleo-a-tiempo-parcial"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

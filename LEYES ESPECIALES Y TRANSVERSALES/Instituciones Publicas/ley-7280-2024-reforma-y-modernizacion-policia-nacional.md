@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 7280/2024"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/12364/ley-n-7280-2024-de-reforma-y-modernizacion-de-la-policia-nacional"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

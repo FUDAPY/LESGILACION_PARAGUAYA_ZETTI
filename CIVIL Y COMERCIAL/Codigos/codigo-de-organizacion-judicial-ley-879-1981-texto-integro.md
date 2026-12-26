@@ -1,11 +1,12 @@
 ---
 titulo: "Código de Organización Judicial (Ley N° 879/1981) — Texto íntegro"
-tipo: "Código orgánico"
+tipo: "CODIGO"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Ley N° 879/1981"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2321/ley-n-879-codigo-de-organizacion-judicial-br"
 vigencia: "Vigente, con las modificaciones de leyes posteriores"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

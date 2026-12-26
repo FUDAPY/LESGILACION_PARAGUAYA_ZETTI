@@ -1,11 +1,12 @@
 ---
 titulo: "Acuerdo y Sentencia N° 79/2026 — Sala Civil (daños y perjuicios por responsabilidad contractual, locación y mejoras)"
-tipo: "Ficha de jurisprudencia"
+tipo: "JURISPRUDENCIA"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Acuerdo y Sentencia N° 79/2026"
 fuente: "Base de Jurisprudencia del Poder Judicial: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=125316 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=125316"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=125316\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=125316"
 vigencia: "Resolución judicial de caso concreto. No constituye precedente vinculante; su cita requiere verificar la línea posterior de la Sala Civil."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Acordada Nº 1305/2019"
 fuente: "Corte Suprema de Justicia del Paraguay — Secretaría General: https://www.pj.gov.py"
 url_fuente: "https://www.pj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

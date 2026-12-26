@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5162/2014, Código de Ejecución Penal; Ley Nº 1286/1998
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3876/ley-n-5162-c-digo-de-ejecuci-n-penal-para-la-rep-blica-del-paraguay-br"
 vigencia: "Vigente; cotejar reformas"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

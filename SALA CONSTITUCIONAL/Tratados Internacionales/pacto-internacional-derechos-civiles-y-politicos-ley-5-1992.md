@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5/1992 (Tratado Internacional - ONU)"
 fuente: "Congreso de la Nación Paraguaya / Gaceta Oficial / ONU"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/11726/ley-n-400-aprueba-el-protocolo-facultativo-del-pacto-internacional-de-derechos-civiles-y-politicos"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

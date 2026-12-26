@@ -6,6 +6,7 @@ numero_norma: "Ley N° 1/1992"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/695/ley-n-1-reforma-parcial-del-codigo-civil"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

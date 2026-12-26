@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 879/1981 (Arts. 28 al 34) con reformas de Ley Nº 2248/20
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2321/ley-n-879-codigo-de-organizacion-judicial-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

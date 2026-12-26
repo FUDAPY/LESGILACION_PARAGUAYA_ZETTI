@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 46/2008 (Código CSJ: 22137)"
 fuente: "Tribunal de Cuentas del Paraguay - Segunda Sala"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=22137"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

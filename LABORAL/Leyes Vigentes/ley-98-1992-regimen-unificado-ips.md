@@ -6,6 +6,7 @@ numero_norma: "Ley N° 98/1992"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98-establece-el-regimen-unificado-de-jubilaciones-y-pensiones-y-modifica-las-disposiciones-del-decreto-ley-n-1-860-50-aprobado-por-la-ley-n-375-56-y-las-leyes-complementarias-n-537-de-fecha-20-de-setiembre-de-1958-430-de-fecha-28-de-diciembre-de-1973-y-1-286-de-fecha-4-de-diciembre-de-1987-br"
 vigencia: "Vigente, con las modificaciones de la Ley N° 2263/2003 y leyes posteriores"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 879/1981"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/2321/ley-n-879-codigo-de-organizacion-judicial-br"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2321/ley-n-879-codigo-de-organizacion-judicial-br"
 vigencia: "Vigente con las modificaciones introducidas por la Ley Nº 6059/2018 y Ley Nº 6351/2019"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

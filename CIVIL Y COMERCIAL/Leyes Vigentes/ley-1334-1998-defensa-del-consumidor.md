@@ -6,6 +6,7 @@ numero_norma: "Ley N° 1334/1998"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/897/ley-n-1334-de-defensa-del-consumidor-y-del-usuario"
 vigencia: "Vigente, con modificaciones (Ley N° 5427/2015 en el art. 28 y Ley N° 6366/2019) y ampliación (Ley N° 2340/2004)"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

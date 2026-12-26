@@ -1,11 +1,12 @@
 ---
 titulo: "Fuentes oficiales de doctrina judicial en el Paraguay: guía de acceso y límites"
-tipo: "Guía de fuentes"
+tipo: "OTRO"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Varias (Corte Suprema de Justicia)"
 fuente: "Poder Judicial del Paraguay: Base de Jurisprudencia https://www.csj.gov.py/jurisprudencia ; Instituto de Investigaciones Jurídicas https://www.pj.gov.py/contenido/931-instituto-de-investigaciones-juridicas/"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia"
 vigencia: "Guía descriptiva. Los enlaces y servicios pueden variar; la verificación corresponde a la fecha de corte."
+estado_vigencia: "informativa"
 actualizado: "2026-11-27"
 ---
 

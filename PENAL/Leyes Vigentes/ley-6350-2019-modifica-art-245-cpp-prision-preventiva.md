@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6350/2019"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/8902/ley-n-6350-modifica-el-art-culo-245-de-la-ley-n-1286-1998-c-digo-procesal-penal-y-sus-modificatorias-las-leyes-n-s-4-431-2011-y-2493-2004"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

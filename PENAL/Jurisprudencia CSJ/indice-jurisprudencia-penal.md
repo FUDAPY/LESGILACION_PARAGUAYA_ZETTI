@@ -6,6 +6,7 @@ numero_norma: "Acuerdos y Sentencias de la Sala Penal"
 fuente: "CSJ / Poder Judicial del Paraguay"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/"
 vigencia: "Fallos publicados; firmeza no verificada"
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

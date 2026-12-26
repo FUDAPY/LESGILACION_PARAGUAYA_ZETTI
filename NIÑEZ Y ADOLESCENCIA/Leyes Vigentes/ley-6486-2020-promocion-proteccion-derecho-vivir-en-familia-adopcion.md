@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6486/2020"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/9165/ley-n-6486-de-promocion-y-proteccion-del-derecho-de-ninos-ninas-y-adolescentes-a-vivir-en-familia-que-regula-las-medidas-de-cuidados-alternativos-y-la-adopcion"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9165/ley-n-6486-de-promocion-y-proteccion-del-derecho-de-ninos-ninas-y-adolescentes-a-vivir-en-familia-que-regula-las-medidas-de-cuidados-alternativos-y-la-adopcion"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

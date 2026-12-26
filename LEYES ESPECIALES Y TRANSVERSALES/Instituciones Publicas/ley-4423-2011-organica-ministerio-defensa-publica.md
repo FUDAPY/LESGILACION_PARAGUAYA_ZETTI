@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 4423/2011"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9185/ley-n-4423-organica-del-ministerio-de-la-defensa-publica"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

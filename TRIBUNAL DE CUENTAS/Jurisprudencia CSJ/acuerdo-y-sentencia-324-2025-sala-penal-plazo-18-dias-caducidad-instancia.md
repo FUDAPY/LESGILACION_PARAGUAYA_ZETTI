@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 324/2025 (Código CSJ: 116565)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Penal"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=116565"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

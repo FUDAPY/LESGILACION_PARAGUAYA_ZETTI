@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 4024/2010"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3557/ley-n-4024-castiga-los-hechos-punibles-de-terrorismo-asociaci-n-terrorista-y-financiamiento-del-terrorismo-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

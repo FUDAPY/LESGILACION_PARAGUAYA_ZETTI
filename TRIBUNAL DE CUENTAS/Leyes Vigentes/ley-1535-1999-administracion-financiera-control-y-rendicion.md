@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1535/1999"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3000/ley-n-1535-1999-de-administraci-n-financiera-del-estado"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

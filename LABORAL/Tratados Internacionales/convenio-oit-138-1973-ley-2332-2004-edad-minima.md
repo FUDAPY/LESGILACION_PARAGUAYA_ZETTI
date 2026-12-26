@@ -6,6 +6,7 @@ numero_norma: "Convenio OIT N° 138 / Ley N° 2332/2004"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/5029/ley-n-2332-aprueba-el-convenio-n-138-sobre-la-edad-minima-1973-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

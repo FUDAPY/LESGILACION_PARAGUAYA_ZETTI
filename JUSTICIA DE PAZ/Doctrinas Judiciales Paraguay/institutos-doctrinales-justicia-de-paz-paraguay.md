@@ -6,6 +6,7 @@ numero_norma: "Doctrina Procesal y Judicial Paraguaya (Ley 879/1981, Ley 1337/19
 fuente: "Corte Suprema de Justicia del Paraguay / Doctrina Procesal Nacional"
 url_fuente: "https://www.csj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

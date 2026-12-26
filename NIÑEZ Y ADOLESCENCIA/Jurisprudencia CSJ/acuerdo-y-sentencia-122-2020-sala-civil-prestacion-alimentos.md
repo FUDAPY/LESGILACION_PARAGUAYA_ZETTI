@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 122/2020"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=84122 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=84122"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=84122"
 vigencia: "Criterio de la Sala Civil y Comercial de la Corte Suprema de Justicia"
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

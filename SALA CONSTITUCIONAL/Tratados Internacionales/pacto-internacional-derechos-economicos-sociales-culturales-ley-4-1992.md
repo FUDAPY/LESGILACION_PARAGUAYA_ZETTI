@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 4/1992 (Tratado Internacional - ONU)"
 fuente: "Corte Suprema de Justicia / Poder Judicial del Paraguay"
 url_fuente: "https://www.pj.gov.py/images/contenido/secretariadegenero/marcolegal/LEY-4-1992.pdf"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

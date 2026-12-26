@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1266/1987"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2492/ley-n-1266-del-registro-del-estado-civil-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

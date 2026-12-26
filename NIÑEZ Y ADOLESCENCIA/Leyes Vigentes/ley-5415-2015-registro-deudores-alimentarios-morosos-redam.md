@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5415/2015"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/8188/crea-el-registro-de-deudores-alimentarios-morosos-redam"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/8188/crea-el-registro-de-deudores-alimentarios-morosos-redam"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

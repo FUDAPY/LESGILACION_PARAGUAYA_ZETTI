@@ -6,6 +6,7 @@ numero_norma: "Acordada Nº 1335/2019 CSJ"
 fuente: "Corte Suprema de Justicia del Paraguay"
 url_fuente: "https://www.pj.gov.py/notas/17495-corte-suprema-de-justicia-aprueba-actualizacion-de-las-100-reglas-de-brasilia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

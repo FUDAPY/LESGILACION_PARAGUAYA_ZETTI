@@ -6,6 +6,7 @@ numero_norma: "Sin AyS verificables en la consulta oficial realizada"
 fuente: "CSJ / Poder Judicial del Paraguay"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/Home/Criterios"
 vigencia: "No determinada"
+estado_vigencia: "no_determinada"
 actualizado: "2026-11-27"
 ---
 

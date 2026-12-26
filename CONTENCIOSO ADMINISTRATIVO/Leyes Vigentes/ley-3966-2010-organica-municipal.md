@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 3966/2010"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/969/ley-n-3966-org-nica-municipal"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

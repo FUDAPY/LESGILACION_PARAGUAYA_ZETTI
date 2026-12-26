@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 276/1994"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9579/ley-n-276-organica-y-funcional-de-la-contraloria-general-de-la-republica"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

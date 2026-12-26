@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6202/2018"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/8927/ley-n-6202-adopta-normas-para-la-prevencion-del-abuso-sexual-y-la-atencion-integral-de-los-ninos-ninas-y-adolescentes-victimas-de-abuso-sexual-"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/8927/ley-n-6202-adopta-normas-para-la-prevencion-del-abuso-sexual-y-la-atencion-integral-de-los-ninos-ninas-y-adolescentes-victimas-de-abuso-sexual-"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

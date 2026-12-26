@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 125/1991"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario"
 vigencia: "Vigente, con modificaciones"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

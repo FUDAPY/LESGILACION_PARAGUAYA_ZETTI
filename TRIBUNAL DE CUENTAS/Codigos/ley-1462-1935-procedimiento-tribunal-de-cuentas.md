@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1462/1935 (modificada por Ley Nº 4046/2010 y Ley Nº 545
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/157/ley-n-1462-establece-el-procedimiento-para-lo-contencioso-administrativo-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

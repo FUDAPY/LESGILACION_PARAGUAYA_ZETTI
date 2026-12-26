@@ -6,6 +6,7 @@ numero_norma: "Resolución MTESS Nº 388/2019"
 fuente: "MTESS"
 url_fuente: "https://www.mtess.gov.py/"
 vigencia: "Derogada (actualizada por Res. MTESS Nº 195/2026 y Res. MTESS Nº 564/2026)"
+estado_vigencia: "derogada"
 actualizado: "2026-11-27"
 ---
 

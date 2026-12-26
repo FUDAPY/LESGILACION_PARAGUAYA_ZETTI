@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 508/2025 (Código CSJ: 113157)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Constitucional"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=113157"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

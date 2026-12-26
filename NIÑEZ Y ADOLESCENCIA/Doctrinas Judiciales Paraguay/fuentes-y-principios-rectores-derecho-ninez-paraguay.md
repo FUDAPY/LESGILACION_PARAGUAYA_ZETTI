@@ -6,6 +6,7 @@ numero_norma: "Compendio Dogmático del Fuero de la Niñez y la Adolescencia"
 fuente: "Doctrina Judicial de la Corte Suprema de Justicia del Paraguay y Tratadistas Especializados"
 url_fuente: "https://www.csj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

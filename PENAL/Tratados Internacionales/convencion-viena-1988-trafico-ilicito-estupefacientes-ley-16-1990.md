@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 16/1990"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas"
 vigencia: "Texto oficial específico no localizado en el catálogo consultado"
+estado_vigencia: "no_determinada"
 actualizado: "2026-11-27"
 ---
 

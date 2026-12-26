@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 2248/2003"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4917/ley-n-2248-modifica-el-articulo-30-de-la-ley-n-879-del-2-de-diciembre-de-1981-codigo-de-organizacion-judicial-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

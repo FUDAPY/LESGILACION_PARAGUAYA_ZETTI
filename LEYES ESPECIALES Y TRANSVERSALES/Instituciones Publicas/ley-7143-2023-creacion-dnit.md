@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 7143/2023"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/12282/ley-n-7143-que-crea-la-direcci-n-nacional-de-ingresos-tributarios"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

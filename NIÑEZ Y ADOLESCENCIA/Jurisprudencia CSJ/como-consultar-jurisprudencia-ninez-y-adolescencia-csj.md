@@ -6,6 +6,7 @@ numero_norma: "Instructivo Oficial de Consulta Jurisprudencial"
 fuente: "Corte Suprema de Justicia del Paraguay — Dirección de Cooperación Internacional y Base Jurisprudencial: https://www.csj.gov.py/jurisprudencia/"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

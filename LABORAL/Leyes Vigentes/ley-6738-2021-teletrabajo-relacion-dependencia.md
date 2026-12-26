@@ -6,6 +6,7 @@ numero_norma: "Ley N° 6738/2021"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9582/ley-n-6738-establece-la-modalidad-del-teletrabajo-en-relaci-n-de-dependencia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

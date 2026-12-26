@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 291/2021 (Código CSJ: 85796)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Constitucional"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=85796"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

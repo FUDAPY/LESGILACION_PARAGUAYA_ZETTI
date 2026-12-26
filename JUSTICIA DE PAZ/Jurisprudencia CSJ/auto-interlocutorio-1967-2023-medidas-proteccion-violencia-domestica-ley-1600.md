@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 1967/2023"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=101969 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=101969"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=101969"
 vigencia: "Resolución judicial de caso concreto. Doctrina constitucional de la Sala Constitucional."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

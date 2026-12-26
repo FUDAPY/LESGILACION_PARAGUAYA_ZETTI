@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 635/1995"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/10453/ley-n-635-reglamenta-la-justicia-electoral"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

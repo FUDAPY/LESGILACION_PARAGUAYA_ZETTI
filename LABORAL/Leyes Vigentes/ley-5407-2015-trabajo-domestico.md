@@ -6,6 +6,7 @@ numero_norma: "Ley N° 5407/2015"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4392/ley-n-5407-del-trabajo-dom-stico-br"
 vigencia: "Vigente, con la modificación del artículo 10 por la Ley N° 6338/2019"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

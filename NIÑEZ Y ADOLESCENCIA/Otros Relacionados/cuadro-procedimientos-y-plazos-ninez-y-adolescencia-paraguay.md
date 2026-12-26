@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1680/2001, Ley Nº 6486/2020, Ley Nº 5415/2015, Ley Nº 
 fuente: "Compilador Normativo Oficial del Fuero de la Niñez y la Adolescencia — República del Paraguay"
 url_fuente: "https://www.bacn.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

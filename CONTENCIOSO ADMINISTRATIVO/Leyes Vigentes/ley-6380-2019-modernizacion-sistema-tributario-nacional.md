@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6380/2019"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizaci-n-y-simplificaci-n-del-sistema-tributario-nacional"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

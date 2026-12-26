@@ -6,6 +6,7 @@ numero_norma: "Ley N° 805/1996"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/694/ley-n-805-modifica-varios-articulos-del-capitulo-xxvi-titulo-ii-libro-iii-del-codigo-civil"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

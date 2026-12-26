@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1337/1988"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/3038/ley-n-1337-codigo-procesal-civil-br"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3038/ley-n-1337-codigo-procesal-civil-br"
 vigencia: "Vigente (Título XIII del Libro IV aplicable por remisión expresa del Art. 2° de la Ley Nº 6059/2018)"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

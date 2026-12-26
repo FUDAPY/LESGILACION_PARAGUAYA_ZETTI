@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6497/2019"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9095/ley-n-6497-modifica-disposiciones-de-la-ley-n-1015-1997-que-previene-y-reprime-los-actos-il-citos-destinados-a-la-legitimaci-n-de-dinero-o-bienes-y-su-modificatoria-ley-n-3783-2009"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

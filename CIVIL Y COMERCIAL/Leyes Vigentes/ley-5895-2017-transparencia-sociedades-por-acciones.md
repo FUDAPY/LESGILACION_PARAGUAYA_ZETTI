@@ -6,6 +6,7 @@ numero_norma: "Ley N° 5895/2017"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9118/ley-n-5895-reglas-de-transparencia-sociedades-por-acciones"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

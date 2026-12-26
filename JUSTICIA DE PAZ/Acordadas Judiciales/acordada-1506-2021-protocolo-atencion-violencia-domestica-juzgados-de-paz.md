@@ -6,6 +6,7 @@ numero_norma: "Acordada Nº 1506/2021 (concordada con Acordadas Nº 642/2010 y N
 fuente: "Corte Suprema de Justicia del Paraguay — Secretaría de Género / Portal Oficial: https://www.pj.gov.py"
 url_fuente: "https://www.pj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

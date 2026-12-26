@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1337/1988 (Arts. 538-588) con modificaciones de Ley Nº 6
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3038/ley-n-1337-codigo-procesal-civil-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 1967/2023 (Código CSJ: 101969)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Constitucional"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=101969"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

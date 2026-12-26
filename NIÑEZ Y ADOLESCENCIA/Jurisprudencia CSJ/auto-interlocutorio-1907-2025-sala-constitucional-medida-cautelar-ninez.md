@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 1907/2025"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=116468 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=116468"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=116468"
 vigencia: "Criterio de la Sala Constitucional de la Corte Suprema de Justicia"
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

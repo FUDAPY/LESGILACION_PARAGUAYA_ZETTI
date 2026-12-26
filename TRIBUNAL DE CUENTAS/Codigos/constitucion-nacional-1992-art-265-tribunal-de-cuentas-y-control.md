@@ -6,6 +6,7 @@ numero_norma: "Constitución Nacional de 1992 (Arts. 265, 281-288)"
 fuente: "BACN / Convención Nacional Constituyente"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

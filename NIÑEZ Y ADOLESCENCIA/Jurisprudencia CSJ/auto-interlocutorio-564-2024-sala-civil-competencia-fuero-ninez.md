@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 564/2024"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=105455 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=105455"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=105455"
 vigencia: "Criterio Vinculante de la Sala Civil y Comercial de la CSJ en Materia de Competencia"
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

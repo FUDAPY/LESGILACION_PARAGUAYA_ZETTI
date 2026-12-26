@@ -6,6 +6,7 @@ numero_norma: "Código del Trabajo (Ley N° 213/1993), Código Procesal del Trab
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación (textos legales) y Portal de Jurisprudencia de la Corte Suprema de Justicia (fichas y sumarios)"
 url_fuente: "https://www.csj.gov.py/jurisprudencia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

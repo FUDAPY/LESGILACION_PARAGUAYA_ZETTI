@@ -1,11 +1,12 @@
 ---
 titulo: "Acuerdo y Sentencia N° 60/2026 — Sala Civil (seguro, incumplimiento contractual y moderación de intereses)"
-tipo: "Ficha de jurisprudencia"
+tipo: "JURISPRUDENCIA"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Acuerdo y Sentencia N° 60/2026"
 fuente: "Base de Jurisprudencia del Poder Judicial: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=124282 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=124282"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=124282\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=124282"
 vigencia: "Resolución judicial de caso concreto. No constituye precedente vinculante."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

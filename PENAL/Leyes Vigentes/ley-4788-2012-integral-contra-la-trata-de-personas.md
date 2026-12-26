@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 4788/2012"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3158/ley-n-4788-integral-contra-la-trata-de-personas-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

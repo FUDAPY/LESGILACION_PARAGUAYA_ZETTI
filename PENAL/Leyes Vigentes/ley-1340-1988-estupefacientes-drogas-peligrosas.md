@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1340/1988"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2562/ley-n-1340-modifica-adiciona-y-actualiza-la-ley-n-357-72"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

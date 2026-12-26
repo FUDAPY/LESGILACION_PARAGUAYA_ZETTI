@@ -6,6 +6,7 @@ numero_norma: "Ley N° 5115/2013"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4685/ley-n-5115-crea-el-ministerio-de-trabajo-empleo-y-seguridad-social-br"
 vigencia: "Vigente, con la modificación de la Ley N° 6320/2019"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

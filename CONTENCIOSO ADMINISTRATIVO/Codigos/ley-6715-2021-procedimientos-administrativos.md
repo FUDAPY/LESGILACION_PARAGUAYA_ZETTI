@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6715/2021"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/10974/ley-n-6715-procedimientos-administrativos"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

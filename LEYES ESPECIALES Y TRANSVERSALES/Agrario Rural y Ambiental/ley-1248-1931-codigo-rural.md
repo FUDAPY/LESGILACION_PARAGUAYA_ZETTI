@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1248/1931"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4116/ley-n-1248-c-digo-rural-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

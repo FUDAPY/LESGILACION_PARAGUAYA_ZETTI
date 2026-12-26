@@ -1,11 +1,12 @@
 ---
 titulo: "Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías (CISG — Viena, 1980) — Ley N° 2611/2005"
-tipo: "Tratado internacional aprobado por ley"
+tipo: "TRATADO INTERNACIONAL"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Ley N° 2611/2005"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/4175/ley-n-2611-aprueba-la-convencion-de-las-naciones-unidas-sobre-los-contratos-de-compraventa-internacional-de-mercaderias"
-url_fuente: \"https://www.bacn.gov.py/leyes-paraguayas/4175/ley-n-2611-aprueba-la-convencion-de-las-naciones-unidas-sobre-los-contratos-de-compraventa-internacional-de-mercaderias\"
+url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4175/ley-n-2611-aprueba-la-convencion-de-las-naciones-unidas-sobre-los-contratos-de-compraventa-internacional-de-mercaderias"
 vigencia: "Vigente en el ordenamiento paraguayo. Ley N° 2611/2005, promulgada el 22 de junio de 2005 (fecha de promulgación publicada por la BACN)."
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

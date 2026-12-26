@@ -6,6 +6,7 @@ numero_norma: "AyS Nº. 65 / 2008"
 fuente: "CSJ — Portal de Jurisprudencia del Poder Judicial del Paraguay"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=14819"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

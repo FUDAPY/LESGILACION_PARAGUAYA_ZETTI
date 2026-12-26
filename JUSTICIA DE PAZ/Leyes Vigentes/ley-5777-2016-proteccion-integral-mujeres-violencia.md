@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5777/2016"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/5144/ley-n-5777-de-proteccion-integral-a-las-mujeres-contra-toda-forma-de-violencia"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/5144/ley-n-5777-de-proteccion-integral-a-las-mujeres-contra-toda-forma-de-violencia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

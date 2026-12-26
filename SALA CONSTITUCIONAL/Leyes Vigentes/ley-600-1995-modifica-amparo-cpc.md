@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 600/1995"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/11593/ley-n-600-deroga-el-articulo-580-y-modifica-el-articulo-582-de-la-ley-n-1-337-88-codigo-procesal-civil"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

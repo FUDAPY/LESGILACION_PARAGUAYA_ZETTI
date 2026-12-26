@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1500/1999"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/10351/ley-n-1500-reglamenta-la-garant-a-constitucional-del-h-beas-corpus"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

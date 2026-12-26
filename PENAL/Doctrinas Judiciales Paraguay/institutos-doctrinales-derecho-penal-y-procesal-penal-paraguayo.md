@@ -6,6 +6,7 @@ numero_norma: "Constitución Nacional; Ley Nº 1160/1997; Ley Nº 1286/1998"
 fuente: "BACN / CSJ / Poder Judicial del Paraguay"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/203/ley-n-1286-c-digo-procesal-penal-br"
 vigencia: "Síntesis doctrinal referida a textos y fallos publicados"
+estado_vigencia: "informativa"
 actualizado: "2026-11-27"
 ---
 

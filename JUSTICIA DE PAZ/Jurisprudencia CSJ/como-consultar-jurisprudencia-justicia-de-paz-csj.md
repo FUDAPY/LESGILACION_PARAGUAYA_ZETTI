@@ -6,6 +6,7 @@ numero_norma: "Guía Metodológica de Consulta Jurisprudencial"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia"
 url_fuente: "https://www.csj.gov.py/jurisprudencia"
 vigencia: "Guía operativa de acceso público."
+estado_vigencia: "informativa"
 actualizado: "2026-11-27"
 ---
 

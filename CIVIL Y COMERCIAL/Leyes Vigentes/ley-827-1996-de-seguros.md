@@ -6,6 +6,7 @@ numero_norma: "Ley N° 827/1996"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/703/ley-n-827-de-seguros"
 vigencia: "Vigente, con las modificaciones de leyes posteriores"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

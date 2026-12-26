@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 296/1994"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2506/ley-n-296-1994-organiza-el-funcionamiento-del-consejo-de-la-magistratura"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

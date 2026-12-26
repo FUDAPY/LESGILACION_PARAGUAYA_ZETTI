@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1600/2000"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/1689/ley-n-1600--contra-la-violencia-domestica"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/1689/ley-n-1600--contra-la-violencia-domestica"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

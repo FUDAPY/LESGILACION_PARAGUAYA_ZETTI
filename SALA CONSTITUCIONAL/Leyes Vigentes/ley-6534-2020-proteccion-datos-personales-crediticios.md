@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6534/2020"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9417/ley-n-6534-de-protecci-n-de-datos-personales-crediticios"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

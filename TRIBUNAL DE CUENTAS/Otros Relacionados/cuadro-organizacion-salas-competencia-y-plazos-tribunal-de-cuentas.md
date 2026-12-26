@@ -6,6 +6,7 @@ numero_norma: "Compendio Procesal de Organización y Plazos (Leyes Nº 879/81, 2
 fuente: "Legislación Positiva Paraguaya / BACN / CSJ"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/157/ley-n-1462-establece-el-procedimiento-para-lo-contencioso-administrativo-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

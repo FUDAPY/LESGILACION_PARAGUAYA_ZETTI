@@ -6,6 +6,7 @@ numero_norma: "Convenio OIT N° 182 / Ley N° 1657/2001"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/621/ley-n-1657-aprueba-el-convenio-n-182-y-la-recomendaci-n-sobre-la-prohibici-n-de-las-peores-formas-de-trabajo-infantil-y-la-acci-n-inmediata-para-su-eliminaci-n-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

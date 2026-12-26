@@ -6,6 +6,7 @@ numero_norma: "Tratado Doctrinal Institucional"
 fuente: "Doctrina Administrativa Paraguaya / CSJ / Ley 879/81 / Ley 2248/03 / Ley 7543/25"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

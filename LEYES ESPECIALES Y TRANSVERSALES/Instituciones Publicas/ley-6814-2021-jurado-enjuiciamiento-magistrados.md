@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6814/2021"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9752/ley-n-6814-regula-el-procedimiento-para-el-enjuiciamiento-y-remoci-n-de-magistrados-judiciales-agentes-fiscales-defensores-p-blicos-y-s-ndicos-de-quiebra-y-deroga-la-ley-n-3759-2009-que-regula-el-procedimiento-para-el-enjuiciamiento-y-remocion-de-magistrados-y-deroga-las-leyes-antecedentes-y-sus-modificatorias"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

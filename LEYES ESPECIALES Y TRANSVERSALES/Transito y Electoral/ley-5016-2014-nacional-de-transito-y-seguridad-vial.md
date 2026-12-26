@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5016/2014"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4418/ley-n-5016-nacional-de-transito-y-seguridad-vial-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

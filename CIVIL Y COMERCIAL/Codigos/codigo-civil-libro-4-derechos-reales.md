@@ -1,11 +1,12 @@
 ---
 titulo: "Código Civil (Ley N° 1183/1985) — Libro Cuarto: Derechos Reales (texto íntegro)"
-tipo: "Código de fondo"
+tipo: "CODIGO"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Ley N° 1183/1985"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/524/ley-n-1183-codigo-civil-iv-parte-libro-cuarto-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

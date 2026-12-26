@@ -6,6 +6,7 @@ numero_norma: "Ley N° 213/1993"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2608/ley-n-213-establece-el-codigo-del-trabajo-br"
 vigencia: "Vigente, con las modificaciones de la Ley N° 496/1995 y leyes posteriores"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

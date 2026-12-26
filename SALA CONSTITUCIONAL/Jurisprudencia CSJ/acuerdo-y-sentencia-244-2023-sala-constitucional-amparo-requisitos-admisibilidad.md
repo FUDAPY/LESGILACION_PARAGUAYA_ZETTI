@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 244/2023 (Código CSJ: 96642)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Constitucional"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=96642"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Ley N° 1034/1983"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2538/ley-n-1034-del-comerciante"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 4439/2011"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3777/ley-n-4439-modifica-y-amplia-varios-articulos-de-la-ley-n-1160-97-codigo-penal-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

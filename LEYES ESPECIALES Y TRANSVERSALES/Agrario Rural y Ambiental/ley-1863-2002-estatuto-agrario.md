@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1863/2002"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3124/ley-n-1863-establece-el-estatuto-agrario-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

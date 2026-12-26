@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 899/1996"
 fuente: "Portal Guaraní / Gaceta Oficial de la República del Paraguay: https://www.portalguarani.com/1692_legislacion_paraguaya_de_la_ninez_y_la_adolescencia/13638_ley_n_899_1996__que_aprueba_la_convencion_interamericana_sobre_obligaciones_alimentarias.html"
 url_fuente: "https://www.portalguarani.com/1692_legislacion_paraguaya_de_la_ninez_y_la_adolescencia/13638_ley_n_899_1996__que_aprueba_la_convencion_interamericana_sobre_obligaciones_alimentarias.html"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

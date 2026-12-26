@@ -6,6 +6,7 @@ numero_norma: "Compendio Doctrinal y Dogmático del Fuero de Paz"
 fuente: "Doctrina Judicial de la Corte Suprema de Justicia del Paraguay y Tratadistas Procesales Nacionales"
 url_fuente: "https://www.csj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

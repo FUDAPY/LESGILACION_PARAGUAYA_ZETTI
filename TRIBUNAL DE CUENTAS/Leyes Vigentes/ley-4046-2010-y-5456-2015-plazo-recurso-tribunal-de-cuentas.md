@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 4046/2010 y Ley Nº 5456/2015"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/554/ley-n-4046-modifica-el-art-culo-4-de-la-ley-n-1-462-1935-que-establece-el-procedimiento-para-lo-contencioso-administrativo-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

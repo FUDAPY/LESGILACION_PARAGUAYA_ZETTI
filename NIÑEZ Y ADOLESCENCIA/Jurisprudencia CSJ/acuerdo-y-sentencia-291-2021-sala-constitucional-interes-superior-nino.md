@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 291/2021"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=85796 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=85796"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=85796"
 vigencia: "Doctrina Constitucional Vinculante"
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

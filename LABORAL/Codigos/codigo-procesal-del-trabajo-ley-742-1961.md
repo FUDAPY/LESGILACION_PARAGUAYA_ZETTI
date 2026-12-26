@@ -6,6 +6,7 @@ numero_norma: "Ley N° 742/1961"
 fuente: "Corte Suprema de Justicia — Portal de Jurisprudencia (resoluciones que invocan el C.P.T.); BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.csj.gov.py/jurisprudencia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

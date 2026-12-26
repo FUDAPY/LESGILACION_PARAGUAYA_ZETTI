@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 609/1995 (modificada por Ley Nº 3986/2010, Ley Nº 7307/
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2333/ley-n-609-1995-organiza-la-corte-suprema-de-justicia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

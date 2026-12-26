@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 601/2025"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=114100 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=114100"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=114100"
 vigencia: "Resolución judicial de caso concreto. Criterio interpretativo de la Sala Civil y Comercial."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

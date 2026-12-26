@@ -6,6 +6,7 @@ numero_norma: "Matriz Procesal de Garantías Constitucionales (Arts. 131-135 y 2
 fuente: "Constitución Nacional / Leyes Nº 609/1995, 1337/1988, 1500/1999 y 6534/2020"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/9580/constitucion-de-la-republica-del-paraguay"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

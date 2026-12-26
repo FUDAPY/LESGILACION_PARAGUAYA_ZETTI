@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1286/1998"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/203/ley-n-1286-c-digo-procesal-penal-br"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/203/ley-n-1286-c-digo-procesal-penal-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Acordadas Nros. 639, 642, 662, 665, 747, 1107, 1108, 1128, 1135 y
 fuente: "Poder Judicial del Paraguay"
 url_fuente: "https://www.pj.gov.py/acordadas-digitales/"
 vigencia: "Publicadas; vigencia individual pendiente de cotejo"
+estado_vigencia: "no_determinada"
 actualizado: "2026-11-27"
 ---
 

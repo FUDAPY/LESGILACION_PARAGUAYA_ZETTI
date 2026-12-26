@@ -1,11 +1,12 @@
 ---
 titulo: "Acuerdo y Sentencia N° 41/2026 — Sala Civil (rescisión y resolución de contrato, contrato de obra y requisitos de la sentencia)"
-tipo: "Ficha de jurisprudencia"
+tipo: "JURISPRUDENCIA"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Acuerdo y Sentencia N° 41/2026"
 fuente: "Base de Jurisprudencia del Poder Judicial: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=120432 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=120432"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=120432\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=120432"
 vigencia: "Resolución judicial de caso concreto. No constituye precedente vinculante."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

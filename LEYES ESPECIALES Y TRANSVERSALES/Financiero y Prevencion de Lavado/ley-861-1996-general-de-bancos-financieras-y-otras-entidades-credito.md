@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 861/1996"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4135/ley-n-861-general-de-bancos-financieras-y-otras-entidades-de-credito-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

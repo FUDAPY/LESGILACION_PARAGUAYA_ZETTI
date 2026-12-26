@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 928/1996"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/10887/ley-n-928-aprueba-la-"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/10887/ley-n-928-aprueba-la-"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

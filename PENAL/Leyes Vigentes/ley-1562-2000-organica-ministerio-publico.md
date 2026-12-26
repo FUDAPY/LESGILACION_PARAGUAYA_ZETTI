@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1562/2000"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/740/ley-n-1562-org-nica-del-ministerio-p-blico-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

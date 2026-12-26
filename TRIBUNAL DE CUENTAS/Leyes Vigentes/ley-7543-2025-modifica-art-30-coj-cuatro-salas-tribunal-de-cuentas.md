@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 7543/2025"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/12912/ley-n-7543-2025-que-modifica-el-art-culo-30-de-la-ley-n-879-1981-codigo-de-organizacion-judicial-modificado-por-la-ley-n-2248-2003"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

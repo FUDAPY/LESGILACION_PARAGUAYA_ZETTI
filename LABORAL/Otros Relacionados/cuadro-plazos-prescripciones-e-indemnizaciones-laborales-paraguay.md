@@ -1,11 +1,12 @@
 ---
 titulo: "Cuadro de plazos, prescripciones e indemnizaciones laborales en el Paraguay"
-tipo: "CUADRO"
+tipo: "OTRO"
 fuero: "LABORAL"
 numero_norma: "Código del Trabajo (Ley N° 213/1993), Ley N° 5407/2015 y Código Procesal del Trabajo (Ley N° 742/1961)"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación (textos legales); Portal de Jurisprudencia de la Corte Suprema de Justicia (disposiciones procesales verificadas)"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -1,11 +1,12 @@
 ---
 titulo: "Institutos doctrinales sistematizados de la Sala Civil de la Corte Suprema de Justicia (2026)"
-tipo: "Doctrina judicial sistematizada"
+tipo: "DOCTRINA"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Acuerdos y Sentencias de la Sala Civil (2026)"
 fuente: "Base de Jurisprudencia del Poder Judicial — campo 'Análisis' de cada resolución: https://www.csj.gov.py/jurisprudencia"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia"
 vigencia: "Criterios correspondientes a resoluciones de 2026. No constituyen precedente vinculante; deben verificarse en el texto del fallo y en la línea posterior de la Sala."
+estado_vigencia: "informativa"
 actualizado: "2026-11-27"
 ---
 

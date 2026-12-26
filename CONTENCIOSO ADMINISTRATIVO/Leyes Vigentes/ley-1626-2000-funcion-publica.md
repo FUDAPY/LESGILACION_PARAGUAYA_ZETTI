@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1626/2000"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/1711/ley-n-1626-de-la-funcion-publica"
 vigencia: "Vigente; complementada/reformulada por Ley Nº 7445/2025"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

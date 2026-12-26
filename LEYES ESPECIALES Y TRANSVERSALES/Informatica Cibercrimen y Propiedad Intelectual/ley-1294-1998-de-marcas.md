@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1294/1998"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/862/ley-n-1294-de-marcas-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

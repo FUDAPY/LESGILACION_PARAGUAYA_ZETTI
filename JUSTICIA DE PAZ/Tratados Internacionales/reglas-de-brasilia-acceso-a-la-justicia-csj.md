@@ -6,6 +6,7 @@ numero_norma: "Acordada CSJ Nº 633/2010 / Acordada CSJ Nº 709/2011 (XIV Cumbre
 fuente: "Corte Suprema de Justicia del Paraguay — Dirección de Derechos Humanos y Portal de Acordadas: https://www.pj.gov.py"
 url_fuente: "https://www.pj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

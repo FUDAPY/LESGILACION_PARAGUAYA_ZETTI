@@ -1,11 +1,12 @@
 ---
 titulo: "Código Procesal Civil (Ley N° 1337/1988) — Texto íntegro"
-tipo: "Código procesal"
+tipo: "CODIGO"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Ley N° 1337/1988"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3038/ley-n-1337-codigo-procesal-civil-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

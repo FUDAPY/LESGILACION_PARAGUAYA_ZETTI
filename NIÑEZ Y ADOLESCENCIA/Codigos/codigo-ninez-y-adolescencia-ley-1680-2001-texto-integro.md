@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1680/2001 (modificada por Ley Nº 2169/2003, Ley Nº 6083
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/5261/ley-n-1680-codigo-de-la-ni-ez-y-la-adolescencia-br"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/5261/ley-n-1680-codigo-de-la-ni-ez-y-la-adolescencia-br"
 vigencia: "Vigente con modificaciones expresas"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

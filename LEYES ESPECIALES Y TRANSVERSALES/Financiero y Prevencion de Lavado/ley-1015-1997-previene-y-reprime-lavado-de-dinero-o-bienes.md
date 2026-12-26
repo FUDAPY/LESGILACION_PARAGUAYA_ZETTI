@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1015/1997"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/988/ley-n-1015-previene-y-reprime-los-actos-ilicitos-destinados-a-la-legitimacion-de-dinero-o-bienes-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

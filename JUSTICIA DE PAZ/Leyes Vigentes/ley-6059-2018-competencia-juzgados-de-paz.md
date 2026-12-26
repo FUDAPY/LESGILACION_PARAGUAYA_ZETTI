@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6059/2018 (modificada por Ley Nº 6351/2019)"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/8503/ley-n-6059-modifica-la-ley-n-87981-codigo-de-organizacion-judicial-y-amplia-sus-disposiciones-y-las-funciones-de-los-juzgados-de-paz"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/8503/ley-n-6059-modifica-la-ley-n-87981-codigo-de-organizacion-judicial-y-amplia-sus-disposiciones-y-las-funciones-de-los-juzgados-de-paz"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

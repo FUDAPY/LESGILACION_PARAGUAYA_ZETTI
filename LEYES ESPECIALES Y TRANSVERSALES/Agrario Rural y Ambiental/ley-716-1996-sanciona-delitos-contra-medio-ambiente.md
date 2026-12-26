@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 716/1996"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2426/ley-n-716-sanciona-delitos-contra-el-medio-ambiente-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

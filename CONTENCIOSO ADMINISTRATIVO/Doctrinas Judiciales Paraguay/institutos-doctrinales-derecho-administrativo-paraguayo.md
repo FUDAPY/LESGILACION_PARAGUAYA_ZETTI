@@ -6,6 +6,7 @@ numero_norma: "Síntesis basada en Ley Nº 6715/2021 y doctrina constitucional/j
 fuente: "BACN / CSJ"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/10974/ley-n-6715-procedimientos-administrativos"
 vigencia: "Aplicable conforme a las normas citadas"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

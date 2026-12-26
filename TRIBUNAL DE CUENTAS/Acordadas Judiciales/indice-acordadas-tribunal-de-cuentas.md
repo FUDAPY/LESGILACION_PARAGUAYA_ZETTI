@@ -6,6 +6,7 @@ numero_norma: "Compilación de Acordadas CSJ (Acordadas Nº 605/2010, 610/2010, 
 fuente: "Corte Suprema de Justicia del Paraguay"
 url_fuente: "https://www.pj.gov.py/contenido/137-acordadas-de-la-corte-suprema-de-justicia/137"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

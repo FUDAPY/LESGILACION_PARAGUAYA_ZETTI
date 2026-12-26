@@ -6,6 +6,7 @@ numero_norma: "AyS Nº. 457 / 2026"
 fuente: "CSJ — Portal de Jurisprudencia del Poder Judicial del Paraguay"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=125369"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

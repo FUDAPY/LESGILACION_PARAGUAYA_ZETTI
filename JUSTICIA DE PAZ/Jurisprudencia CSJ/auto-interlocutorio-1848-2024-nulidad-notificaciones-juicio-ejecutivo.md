@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 1848/2024"
 fuente: "Corte Suprema de Justicia del Paraguay — Base de Jurisprudencia: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=109325 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=109325"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=109325"
 vigencia: "Resolución judicial de caso concreto. Doctrina constitucional vinculante sobre debido proceso."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

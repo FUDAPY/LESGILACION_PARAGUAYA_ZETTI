@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 879/1981 / Ley Nº 2248/2003 / Ley Nº 7543/2025"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2321/ley-n-879-codigo-de-organizacion-judicial"
 vigencia: "Vigente, con reforma pendiente de implementación"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

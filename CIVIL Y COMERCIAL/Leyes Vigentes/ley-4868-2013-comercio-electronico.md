@@ -6,6 +6,7 @@ numero_norma: "Ley N° 4868/2013"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/961/ley-n-4868-comercio-electronico"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

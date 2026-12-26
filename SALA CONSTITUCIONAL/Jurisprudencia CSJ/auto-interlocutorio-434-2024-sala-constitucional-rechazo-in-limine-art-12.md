@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 434/2024 (Código CSJ: 104668)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Constitucional"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=104668"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

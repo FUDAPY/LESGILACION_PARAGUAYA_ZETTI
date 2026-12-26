@@ -6,6 +6,7 @@ numero_norma: "Acordada Nº 1049/2016"
 fuente: "Corte Suprema de Justicia del Paraguay — Dirección de Cooperación y Asistencia Judicial Internacional: https://www.pj.gov.py/contenido/814-restitucion-internacional-de-menores/817"
 url_fuente: "https://www.pj.gov.py/contenido/814-restitucion-internacional-de-menores/817"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

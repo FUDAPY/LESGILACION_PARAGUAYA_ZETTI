@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5659/2016"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/5176/ley-n-5659-promocion-del-buen-trato-crianza-positiva-y-de-proteccion-a-ninos-ninas-y-adolescentes-contra-el-castigo-fisico-o-cualquier-tipo-de-violencia-como-metodo-de-correccion-o-disciplina"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/5176/ley-n-5659-promocion-del-buen-trato-crianza-positiva-y-de-proteccion-a-ninos-ninas-y-adolescentes-contra-el-castigo-fisico-o-cualquier-tipo-de-violencia-como-metodo-de-correccion-o-disciplina"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

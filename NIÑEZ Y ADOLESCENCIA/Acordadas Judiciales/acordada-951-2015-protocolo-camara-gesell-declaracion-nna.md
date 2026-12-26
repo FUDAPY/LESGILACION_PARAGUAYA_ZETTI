@@ -6,6 +6,7 @@ numero_norma: "Acordada Nº 951/2015"
 fuente: "Corte Suprema de Justicia del Paraguay — Dirección Técnico Forense y Portal de Noticias Institucionales: https://www.pj.gov.py/notas/2865-habilitan-espacio-para-tratar-a-ninos-victimas-de-maltrato-o-abuso-sexual"
 url_fuente: "https://www.pj.gov.py/notas/2865-habilitan-espacio-para-tratar-a-ninos-victimas-de-maltrato-o-abuso-sexual"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

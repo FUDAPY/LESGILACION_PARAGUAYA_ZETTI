@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6083/2018"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación: https://www.bacn.gov.py/leyes-paraguayas/8441/ley-n-6083-modifica-la-ley-n-168001-codigo-de-la-ninez-y-la-adolescencia"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/8441/ley-n-6083-modifica-la-ley-n-168001-codigo-de-la-ninez-y-la-adolescencia"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

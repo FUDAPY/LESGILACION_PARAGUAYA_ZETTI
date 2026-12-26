@@ -6,6 +6,7 @@ numero_norma: "Acuerdo y Sentencia Nº 982/2012"
 fuente: "CSJ / Poder Judicial del Paraguay"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=28562"
 vigencia: "Fallo publicado; firmeza no verificada"
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

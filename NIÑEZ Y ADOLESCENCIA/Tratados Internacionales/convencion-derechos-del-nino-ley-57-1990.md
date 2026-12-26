@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 57/1990 (Asamblea General de la ONU, 20 de noviembre de 1
 fuente: "Poder Judicial de la República del Paraguay — Compilador Oficial: https://www.csj.gov.py/cache/lederes/P-0-20121990-L-57-1.pdf"
 url_fuente: "https://www.csj.gov.py/cache/lederes/P-0-20121990-L-57-1.pdf"
 vigencia: "Vigente (Rango supralegal constitucional, Art. 137 CN)"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

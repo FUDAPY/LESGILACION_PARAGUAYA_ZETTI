@@ -6,6 +6,7 @@ numero_norma: "Ley N° 154/1969"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/976/ley-n-154-ley-de-quiebras"
 vigencia: "Vigente, con modificaciones (Ley N° 5025 en los arts. 138 y 139)"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

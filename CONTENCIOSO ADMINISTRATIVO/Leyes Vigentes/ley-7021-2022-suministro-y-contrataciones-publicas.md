@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 7021/2022"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/11220/ley-n-7021-2022-de-suministro-y-contrataciones-p-blicas"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

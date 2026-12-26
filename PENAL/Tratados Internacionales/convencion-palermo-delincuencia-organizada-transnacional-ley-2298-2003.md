@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 2298/2003"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4971/ley-n-2298-aprueba-la-convencion-de-las-naciones-unidas-contra-la-delincuencia-organizada-transnacional-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

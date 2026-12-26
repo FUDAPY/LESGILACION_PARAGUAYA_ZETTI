@@ -6,6 +6,7 @@ numero_norma: "Guía Metodológica del Portal CSJ"
 fuente: "Poder Judicial del Paraguay / Dirección de Informática Judicial"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

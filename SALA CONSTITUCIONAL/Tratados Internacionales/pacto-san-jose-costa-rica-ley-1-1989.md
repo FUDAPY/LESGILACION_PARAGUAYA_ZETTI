@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1/1989 (Tratado Internacional - OEA)"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2619/ley-n-1-aprueba-y-ratifica-la-convenci-n-americana-sobre-derechos-humanos-o-pacto-de-san-jos-de-costa-rica-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 # LEY Nº 1/1989 — QUE APRUEBA Y RATIFICA LA CONVENCIÓN AMERICANA SOBRE DERECHOS HUMANOS (PACTO DE SAN JOSÉ DE COSTA RICA)

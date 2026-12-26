@@ -6,6 +6,7 @@ numero_norma: "Ley N° 669/1995"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2342/ley-n-669-tasas-judiciales"
 vigencia: "Vigente, con las actualizaciones posteriores de los montos"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

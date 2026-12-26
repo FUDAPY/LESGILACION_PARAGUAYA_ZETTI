@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1160/1997"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/3497/ley-n-1160-1997-c-digo-penal"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

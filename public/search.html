@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscador — Legislación Paraguaya</title>
+<meta name="description" content="Buscador estático del acervo LESGILACION_PARAGUAYA_ZETTI: 215 documentos jurídicos paraguayos con metadatos verificables.">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --ink: #1d2321;
+    --muted: #5d6660;
+    --line: #dcd7cc;
+    --accent: #7a1f2b;
+    --accent-soft: #f3e4e5;
+    --ok: #1f6a45;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  header {
+    background: linear-gradient(180deg, #1d2321 0%, #2a3530 100%);
+    color: #f6f4ef;
+    padding: 2.2rem 1.25rem 1.9rem;
+    border-bottom: 4px solid var(--accent);
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 1.25rem; }
+  header h1 { margin: 0 0 .25rem; font-size: clamp(1.5rem, 3.2vw, 2.15rem); letter-spacing: -.01em; font-weight: 650; }
+  header p { margin: 0; color: #c9d1cb; max-width: 70ch; }
+  .stats { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .9rem; font-size: .86rem; color: #b7c2ba; }
+  .stats strong { color: #fff; }
+
+  main { padding: 1.5rem 0 3rem; }
+
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1rem;
+    box-shadow: 0 1px 2px rgba(20, 24, 22, .04);
+  }
+  .search-row { display: grid; gap: .6rem; grid-template-columns: 1fr auto; }
+  input[type="search"], select {
+    width: 100%;
+    font: inherit;
+    color: var(--ink);
+    background: #fdfcf9;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: .62rem .75rem;
+    min-height: 44px;
+  }
+  input[type="search"]:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: .6rem;
+    margin-top: .6rem;
+  }
+  .filters label { display: flex; flex-direction: column; gap: .2rem; font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .actions { display: flex; gap: .5rem; margin-top: .7rem; flex-wrap: wrap; align-items: center; }
+  button {
+    font: inherit;
+    cursor: pointer;
+    border: 1px solid var(--line);
+    background: #fdfcf9;
+    color: var(--ink);
+    border-radius: 8px;
+    padding: .5rem .9rem;
+    min-height: 40px;
+  }
+  button:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .count { margin-left: auto; color: var(--muted); font-size: .9rem; }
+
+  .results { display: grid; gap: .85rem; margin-top: 1.1rem; }
+  article {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: .95rem 1.05rem;
+  }
+  article h2 { margin: 0 0 .45rem; font-size: 1.06rem; line-height: 1.35; font-weight: 650; }
+  article h2 a { color: var(--ink); text-decoration: none; }
+  article h2 a:hover { color: var(--accent); text-decoration: underline; }
+  .chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .5rem; }
+  .chip {
+    display: inline-block;
+    font-size: .74rem;
+    letter-spacing: .03em;
+    padding: .13rem .5rem;
+    border-radius: 999px;
+    background: #eeeae1;
+    color: #38423c;
+    text-transform: uppercase;
+  }
+  .chip.tipo { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .chip.estado-vigente { background: #e2f0e8; color: var(--ok); }
+  .chip.estado-jurisprudencia { background: #e4ebf3; color: #2a4d70; }
+  .chip.estado-informativa { background: #f1ecdc; color: #6e5a1c; }
+  .chip.estado-derogada, .chip.estado-no_determinada { background: #f0e2e2; color: #7a2b2b; }
+  .meta { font-size: .86rem; color: var(--muted); margin: 0 0 .45rem; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .extract { margin: 0 0 .55rem; font-size: .92rem; color: #333b36; }
+  .doc-links { display: flex; flex-wrap: wrap; gap: .9rem; font-size: .86rem; }
+  .doc-links a { color: var(--accent); }
+  .extract mark { background: #f6e2a8; color: inherit; padding: 0 .1em; border-radius: 2px; }
+
+  .empty {
+    margin-top: 1.1rem;
+    padding: 1.6rem;
+    text-align: center;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+  }
+  .empty strong { color: var(--ink); display: block; margin-bottom: .25rem; }
+
+  footer { border-top: 1px solid var(--line); padding: 1.2rem 0 2.2rem; color: var(--muted); font-size: .84rem; }
+  footer a { color: var(--accent); }
+
+  @media (max-width: 620px) {
+    .search-row { grid-template-columns: 1fr; }
+    .count { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Legislación Paraguaya — Buscador del acervo</h1>
+    <p>Consulta los 215 documentos del repositorio <strong>LESGILACION_PARAGUAYA_ZETTI</strong> por texto, fuero, tipo de norma y estado de vigencia. Búsqueda 100 % local: no se envía nada a ningún servidor.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-label="Filtros de búsqueda">
+    <form id="form" role="search" onsubmit="return false">
+      <div class="search-row">
+        <label for="q" class="sr-only" style="position:absolute;left:-9999px">Buscar</label>
+        <input id="q" type="search" placeholder="Buscar por tema, norma, artículo… (ej. consumidor, cómputo de plazos, violencia doméstica)" autocomplete="off" spellcheck="false">
+        <button type="button" id="clear">Limpiar</button>
+      </div>
+      <div class="filters">
+        <label>Fuero / libro
+          <select id="fuero"><option value="">Todos</option></select>
+        </label>
+        <label>Tipo de norma
+          <select id="tipo"><option value="">Todos</option></select>
+        </label>
+        <label>Estado de vigencia
+          <select id="estado"><option value="">Todos</option></select>
+        </label>
+        <label>Subcategoría
+          <select id="subcategoria"><option value="">Todas</option></select>
+        </label>
+      </div>
+      <div class="actions">
+        <button type="button" id="solo-vigentes">Solo normas vigentes</button>
+        <button type="button" id="solo-juris">Solo jurisprudencia</button>
+        <button type="button" id="solo-codigos">Solo códigos</button>
+        <span class="count" id="count" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </section>
+
+  <section class="results" id="results" aria-label="Resultados"></section>
+  <div class="empty" id="empty" hidden>
+    <strong>Sin resultados.</strong>
+    Pruebe con otras palabras o quite filtros. La búsqueda solo usa el nombre, metadatos y encabezados del documento.
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Índice generado por <code>scripts/generar_indice.py</code>. Documento fuente en <a href="../docs/indice-general.md">docs/indice-general.md</a> · Catálogo de libros: <a href="../docs/libros-paraguayos.md">docs/libros-paraguayos.md</a> · Esquema: <a href="../docs/esquema-metadatos.md">docs/esquema-metadatos.md</a> · <a href="https://github.com/FUDAPY/LESGILACION_PARAGUAYA_ZETTI">Repositorio</a></p>
+  </div>
+</footer>
+
+<script src="../docs/indice-busqueda.js"></script>
+<script>
+(function () {
+  'use strict';
+  var DATA = window.INDICE_DATA;
+  var docs = (DATA && DATA.documentos) || [];
+  var $ = function (id) { return document.getElementById(id); };
+  var qEl = $('q'), fueroEl = $('fuero'), tipoEl = $('tipo'), estadoEl = $('estado'),
+      subEl = $('subcategoria'), resultsEl = $('results'), emptyEl = $('empty'),
+      countEl = $('count'), statsEl = $('stats');
+
+  function norm(s) {
+    return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function fillSelect(el, values, labels) {
+    values.forEach(function (v, i) {
+      var o = document.createElement('option');
+      o.value = v;
+      o.textContent = labels ? labels[i] : v;
+      el.appendChild(o);
+    });
+  }
+
+  if (DATA && DATA.meta) {
+    statsEl.innerHTML = '<span><strong>' + docs.length + '</strong> documentos</span>' +
+      '<span><strong>' + Object.keys(DATA.por_fuero || {}).length + '</strong> fueros / libros</span>' +
+      '<span><strong>' + Object.keys(DATA.por_tipo || {}).length + '</strong> tipos de norma</span>' +
+      '<span>Índice generado: <strong>' + esc(DATA.meta.generado) + '</strong></span>';
+  }
+
+  var porFuero = {}; docs.forEach(function (d) { porFuero[d.fuero] = 1; });
+  var porTipo = {}; docs.forEach(function (d) { porTipo[d.tipo] = 1; });
+  var porEstado = {}; docs.forEach(function (d) { porEstado[d.estado_vigencia] = 1; });
+  var porSub = {}; docs.forEach(function (d) { if (d.subcategoria) porSub[d.subcategoria] = 1; });
+
+  fillSelect(fueroEl, Object.keys(porFuero).sort());
+  fillSelect(tipoEl, Object.keys(porTipo).sort());
+  fillSelect(estadoEl, Object.keys(porEstado).sort());
+  fillSelect(subEl, Object.keys(porSub).sort());
+
+  // Pre-cálculo: texto normalizado por documento y por campo (para puntuar)
+  docs.forEach(function (d) {
+    d._titulo = norm(d.titulo);
+    d._numero = norm(d.numero_norma);
+    d._kws = norm((d.palabras_clave || []).join(' '));
+    d._heads = norm((d.encabezados || []).join(' '));
+    d._extra = norm(d.extracto);
+    d._hay = [d._titulo, d._numero, d._kws, d._heads, d._extra, norm(d.busqueda)].join(' ');
+  });
+
+  function scoreDoc(d, tokens) {
+    var hay = d._hay, score = 0;
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i];
+      if (hay.indexOf(t) === -1) return 0;
+      var s = 1;
+      if (d._titulo.indexOf(t) !== -1) s += 6;
+      if (d._numero.indexOf(t) !== -1) s += 4;
+      if (d._kws.indexOf(t) !== -1) s += 3;
+      if (d._heads.indexOf(t) !== -1) s += 2;
+      score += s;
+    }
+    if (d._titulo.indexOf(tokens.join(' ')) !== -1) score += 8;
+    return score;
+  }
+
+  function highlight(text, tokens) {
+    var out = esc(text || '');
+    tokens.forEach(function (t) {
+      if (t.length < 2) return;
+      var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      out = out.replace(re, '<mark>$1</mark>');
+    });
+    return out;
+  }
+
+  function render() {
+    var raw = qEl.value.trim();
+    var tokens = norm(raw).split(/\s+/).filter(Boolean);
+    var fuero = fueroEl.value, tipo = tipoEl.value, estado = estadoEl.value, sub = subEl.value;
+
+    var list = docs.filter(function (d) {
+      if (fuero && d.fuero !== fuero) return false;
+      if (tipo && d.tipo !== tipo) return false;
+      if (estado && d.estado_vigencia !== estado) return false;
+      if (sub && d.subcategoria !== sub) return false;
+      return true;
+    }).map(function (d) {
+      return { d: d, score: tokens.length ? scoreDoc(d, tokens) : 1 };
+    }).filter(function (x) { return x.score > 0; });
+
+    if (tokens.length) {
+      list.sort(function (a, b) { return b.score - a.score || a.d.titulo.localeCompare(b.d.titulo, 'es'); });
+    }
+
+    countEl.textContent = list.length + (list.length === 1 ? ' resultado' : ' resultados') +
+      (list.length !== docs.length ? ' (de ' + docs.length + ')' : '');
+    resultsEl.innerHTML = '';
+    emptyEl.hidden = list.length !== 0;
+
+    var frag = document.createDocumentFragment();
+    list.forEach(function (x) {
+      var d = x.d;
+      var art = document.createElement('article');
+      var href = '../' + encodeURI(d.ruta);
+      var html = '<h2><a href="' + href + '">' + highlight(d.titulo, tokens) + '</a></h2>' +
+        '<div class="chips">' +
+          '<span class="chip tipo">' + esc(d.tipo) + '</span>' +
+          '<span class="chip">' + esc(d.fuero) + '</span>' +
+          (d.subcategoria ? '<span class="chip">' + esc(d.subcategoria) + '</span>' : '') +
+          '<span class="chip estado-' + esc(d.estado_vigencia) + '">' + esc(d.estado_vigencia.replace('_', ' ')) + '</span>' +
+        '</div>' +
+        '<p class="meta"><b>' + highlight(d.numero_norma, tokens) + '</b> · ' + esc(d.fuente) + ' · actualizado ' + esc(d.actualizado) + '</p>' +
+        (d.extracto ? '<p class="extract">' + highlight(d.extracto, tokens) + '</p>' : '') +
+        '<div class="doc-links">' +
+          '<a href="' + href + '">Abrir documento</a>' +
+          (d.url_fuente ? '<a href="' + esc(d.url_fuente) + '" target="_blank" rel="noopener">Fuente oficial ↗</a>' : '') +
+          '<span style="color:var(--muted)">' + esc(d.ruta) + '</span>' +
+        '</div>';
+      art.innerHTML = html;
+      frag.appendChild(art);
+    });
+    resultsEl.appendChild(frag);
+  }
+
+  ['input', 'change'].forEach(function (ev) {
+    qEl.addEventListener(ev, render);
+    [fueroEl, tipoEl, estadoEl, subEl].forEach(function (el) { el.addEventListener(ev, render); });
+  });
+
+  $('clear').addEventListener('click', function () {
+    qEl.value = ''; fueroEl.value = ''; tipoEl.value = ''; estadoEl.value = ''; subEl.value = '';
+    render(); qEl.focus();
+  });
+  $('solo-vigentes').addEventListener('click', function () { estadoEl.value = 'vigente'; render(); });
+  $('solo-juris').addEventListener('click', function () { estadoEl.value = 'jurisprudencia'; render(); });
+  $('solo-codigos').addEventListener('click', function () { tipoEl.value = 'CODIGO'; render(); });
+
+  // Parámetros de URL: ?q=...&fuero=...&tipo=...&estado=...
+  var params = new URLSearchParams(location.search);
+  if (params.get('q')) qEl.value = params.get('q');
+  if (params.get('fuero')) fueroEl.value = params.get('fuero');
+  if (params.get('tipo')) tipoEl.value = params.get('tipo');
+  if (params.get('estado')) estadoEl.value = params.get('estado');
+
+  render();
+})();
+</script>
+</body>
+</html>

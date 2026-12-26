@@ -6,6 +6,7 @@ numero_norma: "Acordadas N° 568/2009 a N° 1669/2022"
 fuente: "Poder Judicial del Paraguay — Acordadas Digitales de la Corte Suprema de Justicia"
 url_fuente: "https://www.pj.gov.py/acordadas-digitales/"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

@@ -6,6 +6,7 @@ numero_norma: "Acordadas Varias de la CSJ (2010 - 2026)"
 fuente: "Corte Suprema de Justicia del Paraguay — Secretaría General y Portal Institucional: https://www.pj.gov.py"
 url_fuente: "https://www.pj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

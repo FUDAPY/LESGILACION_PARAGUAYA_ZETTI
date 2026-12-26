@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 2535/2005 (Tratado Internacional - ONU)"
 fuente: "BACN / Congreso de la Nación Paraguaya"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4027/ley-n-2535-aprueba-la-convencion-de-las-naciones-unidas-contra-la-corrupcion-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 # LEY Nº 2535/2005 — QUE APRUEBA LA CONVENCIÓN DE LAS NACIONES UNIDAS CONTRA LA CORRUPCIÓN (MÉRIDA, 2003)

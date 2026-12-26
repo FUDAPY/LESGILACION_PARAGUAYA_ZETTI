@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 5446/2015"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4435/ley-n-5446-pol-ticas-p-blicas-para-mujeres-rurales-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

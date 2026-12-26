@@ -6,6 +6,7 @@ numero_norma: "Auto Interlocutorio Nº 1907/2025 (Código CSJ: 116468)"
 fuente: "Corte Suprema de Justicia del Paraguay - Sala Constitucional"
 url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=116468"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

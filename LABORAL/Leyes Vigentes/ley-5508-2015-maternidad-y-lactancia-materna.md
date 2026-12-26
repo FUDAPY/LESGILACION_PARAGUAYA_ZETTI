@@ -6,6 +6,7 @@ numero_norma: "Ley N° 5508/2015"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/4428/ley-n-5508-promoci-n-protecci-n-de-la-maternidad-y-apoyo-a-la-lactancia-materna-br"
 vigencia: "Vigente, con las modificaciones de la Ley N° 6453/2019"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

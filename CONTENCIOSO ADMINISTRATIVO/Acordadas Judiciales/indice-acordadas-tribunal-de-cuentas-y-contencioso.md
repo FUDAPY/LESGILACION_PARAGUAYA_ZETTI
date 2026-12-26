@@ -6,6 +6,7 @@ numero_norma: "Acordadas N.º 605/2010, 610/2010, 728/2011, 1107/2016, 1128/2016
 fuente: "Poder Judicial del Paraguay / CSJ"
 url_fuente: "https://www.pj.gov.py/acordadas-digitales/"
 vigencia: "Índice publicado; vigencia individual no determinada por el índice"
+estado_vigencia: "informativa"
 actualizado: "2026-11-27"
 ---
 

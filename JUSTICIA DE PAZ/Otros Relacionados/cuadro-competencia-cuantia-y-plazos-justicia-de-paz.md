@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 6059/2018, Ley Nº 879/1981, Ley Nº 1337/1988, Ley Nº 1
 fuente: "Compilador Normativo Oficial del Fuero de Paz — República del Paraguay"
 url_fuente: "https://www.bacn.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

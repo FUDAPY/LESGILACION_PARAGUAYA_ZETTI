@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1328/1998"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/908/ley-n-1328-derecho-de-autor-y-derechos-conexos-br"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

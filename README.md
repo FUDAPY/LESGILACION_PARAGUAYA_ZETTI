@@ -119,10 +119,13 @@ fuero: "CIVIL Y COMERCIAL | CONTENCIOSO ADMINISTRATIVO | JUSTICIA DE PAZ | LABOR
 numero_norma: "Identificador oficial (Ej. Ley Nº 1183/1985 / Acordada Nº 1335/2019 / A. y S. Nº 291/2021)"
 fuente: "Entidad oficial de origen (BACN / Corte Suprema de Justicia / Gaceta Oficial / MTESS)"
 url_fuente: "Enlace web directo a la fuente primaria digital"
-vigencia: "Vigente | Modificada parcialmente | Derogada | Histórica"
+vigencia: "Vigente | Modificada parcialmente | Derogada | Histórica (texto libre con detalle)"
+estado_vigencia: "vigente | derogada | jurisprudencia | informativa | no_determinada"
 actualizado: "2026-11-27"
 ---
 ```
+
+`estado_vigencia` es una clasificación operativa y determinista derivada del texto de `vigencia` (regla documentada en [`docs/esquema-metadatos.md`](docs/esquema-metadatos.md)). El texto original de `vigencia` se conserva sin cambios como detalle. Los valores de `tipo` están normalizados al vocabulario canónico de la tabla anterior; el detalle de la normalización y del vocabulario de `fuero` está en [`docs/esquema-metadatos.md`](docs/esquema-metadatos.md).
 
 ### Reglas de Formato y Calidad Forense
 1. **Articulado Estandarizado:** Los artículos se identifican uniformemente con la sintaxis `**Art. X.-** ` o `**Art. X bis.-** `, garantizando una lectura limpia y eliminando duplicidades ortográficas (`..-**`).
@@ -145,7 +148,39 @@ La totalidad de los textos y resoluciones jurídicas incorporados en este reposi
 
 ---
 
-## 5. Mantenimiento y Control de Calidad
+## 5. Índices, Búsqueda y Validación
+
+El acervo se indexa y valida de forma automática a partir del frontmatter. **No se inventan datos**: los índices solo reorganizan y resumen metadatos y contenido ya presentes en los documentos.
+
+| Recurso | Descripción |
+|---|---|
+| [`docs/indice-general.md`](docs/indice-general.md) | Tabla maestra con los 215 documentos (título, tipo, fuero, número de norma, estado y enlace). |
+| [`docs/indice-por-area.md`](docs/indice-por-area.md) | Índice agrupado por fuero y subcategoría. |
+| [`docs/libros-paraguayos.md`](docs/libros-paraguayos.md) | Catálogo de los 9 "libros" (fueros) del acervo, con descripción, conteo y textos fundamentales. |
+| [`docs/palabras-clave-universales.md`](docs/palabras-clave-universales.md) | Glosario de palabras clave extraídas de nombres de archivo y secciones "Palabras clave". |
+| [`docs/indice-busqueda.json`](docs/indice-busqueda.json) | Índice máquina-legible para IA: metadatos, encabezados, extracto y campo `busqueda` normalizado. |
+| [`docs/busqueda-simple.md`](docs/busqueda-simple.md) | Guía de búsqueda para humanos y protocolo de citación para IA. |
+| [`docs/esquema-metadatos.md`](docs/esquema-metadatos.md) | Esquema del frontmatter, vocabularios controlados y reglas de derivación. |
+| [`public/search.html`](public/search.html) | Buscador estático en el navegador (texto, fuero, tipo, estado y subcategoría). |
+| [`docs/bitacora-fases.md`](docs/bitacora-fases.md) | Bitácora de implementación con el resumen y los resultados de cada fase. |
+
+### Scripts
+
+```bash
+python3 scripts/validar.py                  # valida frontmatter, vocabularios, coherencia e índice
+python3 scripts/generar_indice.py           # regenera docs/indice-*.md, libros-paraguayos.md y el JSON
+python3 scripts/generar_indice.py --check   # falla si los índices están desactualizados
+python3 scripts/normalizar_metadatos.py --check  # verifica metadatos ya normalizados
+python3 scripts/buscar.py "consumidor" --fuero "CIVIL Y COMERCIAL"
+```
+
+La única dependencia es `pyyaml` (ver `requirements-dev.txt`). El flujo de GitHub Actions [`.github/workflows/validar.yml`](.github/workflows/validar.yml) ejecuta estas comprobaciones en cada push y pull request hacia `main`.
+
+Para habilitar el buscador en GitHub Pages: *Settings → Pages → Deploy from a branch* → rama `main`, carpeta `/ (root)`; quedará en `https://FUDAPY.github.io/LESGILACION_PARAGUAYA_ZETTI/public/search.html`.
+
+---
+
+## 6. Mantenimiento y Control de Calidad
 
 Compilado, estructurado y mantenido por **Zetti Digital PY**.
 

@@ -6,6 +6,7 @@ numero_norma: "Compendio de Acordadas Reglamentarias CSJ"
 fuente: "Corte Suprema de Justicia del Paraguay — Dirección General de Planificación y Desarrollo / Portal Oficial: https://www.pj.gov.py"
 url_fuente: "https://www.pj.gov.py"
 vigencia: "Vigente"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

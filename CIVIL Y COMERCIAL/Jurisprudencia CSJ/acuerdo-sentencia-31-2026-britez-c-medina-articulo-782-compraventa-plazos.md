@@ -1,11 +1,12 @@
 ---
 titulo: "Acuerdo y Sentencia N° 31/2026 — Sala Civil (art. 782 del Código Civil: límite a la resolución de la compraventa a plazos)"
-tipo: "Ficha de jurisprudencia"
+tipo: "JURISPRUDENCIA"
 fuero: "CIVIL Y COMERCIAL"
 numero_norma: "Acuerdo y Sentencia N° 31/2026"
 fuente: "Base de Jurisprudencia del Poder Judicial: https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=119856 — Documento: https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=119856"
-url_fuente: \"https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=119856\"
+url_fuente: "https://www.csj.gov.py/jurisprudencia/home/detalle?codigo=119856"
 vigencia: "Resolución judicial de caso concreto. No constituye precedente vinculante."
+estado_vigencia: "jurisprudencia"
 actualizado: "2026-11-27"
 ---
 

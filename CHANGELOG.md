@@ -1,0 +1,36 @@
+# Changelog
+
+## v1.0.0 — 2026-12-26
+
+Primera versión estructurada con metadatos normalizados, índices, búsqueda y
+validación automática.
+
+### Añadido
+
+- `estado_vigencia` en los 215 documentos (vocabulario controlado derivado de
+  `vigencia`): `vigente` 178, `jurisprudencia` 24, `informativa` 9,
+  `no_determinada` 3, `derogada` 1.
+- Índices generados: `docs/indice-general.md`, `docs/indice-por-area.md`,
+  `docs/libros-paraguayos.md`, `docs/palabras-clave-universales.md`.
+- Índice máquina-legible para IA: `docs/indice-busqueda.json` (+ bundle
+  `docs/indice-busqueda.js`).
+- Buscador estático: `public/search.html` y `public/index.html`.
+- Scripts: `scripts/normalizar_metadatos.py`, `scripts/generar_indice.py`,
+  `scripts/validar.py`, `scripts/buscar.py`.
+- Documentación: `docs/esquema-metadatos.md`, `docs/busqueda-simple.md`,
+  `docs/bitacora-fases.md`.
+- CI: `.github/workflows/validar.yml`; `requirements-dev.txt`; `.gitattributes`.
+- `README.md`: esquema con `estado_vigencia` y sección «Índices, Búsqueda y
+  Validación».
+
+### Corregido
+
+- `tipo` normalizado al vocabulario canónico del README en 30 documentos.
+- `url_fuente` con comillas escapadas corregidas en 22 documentos.
+
+### Notas
+
+- No se modificó el cuerpo de los documentos ni el texto original de
+  `vigencia`.
+- No se añadieron campos que el acervo no tenía (`area`, `fecha_promulgacion`,
+  `numero_gaceta`); `fuero` cumple el rol de área.

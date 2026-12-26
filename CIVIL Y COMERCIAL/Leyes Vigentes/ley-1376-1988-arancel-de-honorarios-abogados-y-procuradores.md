@@ -6,6 +6,7 @@ numero_norma: "Ley N° 1376/1988"
 fuente: "BACN — Biblioteca y Archivo del Congreso de la Nación"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/2444/ley-n-1376-arancel-de-honorarios-de-abogados-y-procuradores"
 vigencia: "Vigente, con modificaciones (Ley N° 4590 en los arts. 27, inciso e), 54 y 55)"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 

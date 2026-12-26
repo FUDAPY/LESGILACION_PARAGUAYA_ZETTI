@@ -6,6 +6,7 @@ numero_norma: "Ley Nº 1286/1998, Código Procesal Penal"
 fuente: "BACN"
 url_fuente: "https://www.bacn.gov.py/leyes-paraguayas/203/ley-n-1286-c-digo-procesal-penal-br"
 vigencia: "Vigente; cotejar reformas del CPP"
+estado_vigencia: "vigente"
 actualizado: "2026-11-27"
 ---
 
